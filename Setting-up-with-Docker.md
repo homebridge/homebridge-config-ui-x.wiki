@@ -1,0 +1,29 @@
+Homebridge Config UI X is supported by the [oznu/homebridge](https://github.com/oznu/docker-homebridge) docker image.
+
+To enable Homebridge Config UI X start the container with the `HOMEBRIDGE_CONFIG_UI=1` environment variable.
+
+*You do not need to (and should not) add homebridge-config-ui-x related config to your `config.json` when using this plugin with docker.*
+
+#### Example:
+
+```shell
+docker run --name=homebridge --net=host -e HOMEBRIDGE_CONFIG_UI=1 oznu/homebridge
+```
+
+#### Docker Compose Example:
+
+```yml
+version: '2'
+services:
+  homebridge:
+    image: oznu/homebridge:raspberry-pi
+    restart: always
+    network_mode: host
+    volumes:
+      - ./config:/homebridge
+    environment:
+      - PGID=1000
+      - PUID=1000
+      - HOMEBRIDGE_CONFIG_UI=1
+      - HOMEBRIDGE_CONFIG_UI_PORT=8080
+```
