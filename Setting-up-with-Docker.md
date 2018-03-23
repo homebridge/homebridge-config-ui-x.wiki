@@ -16,7 +16,7 @@ docker run --name=homebridge --net=host -e HOMEBRIDGE_CONFIG_UI=1 oznu/homebridg
 version: '2'
 services:
   homebridge:
-    image: oznu/homebridge:raspberry-pi
+    image: oznu/homebridge:latest # use "raspberry-pi" instead of "latest" for arm devices
     restart: always
     network_mode: host
     volumes:
