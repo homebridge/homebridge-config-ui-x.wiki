@@ -2,7 +2,9 @@ If you wish to enable secure connections to your [homebridge-config-ui-x](https:
 
 [Nginx](https://www.nginx.com/) is a free, open source web server which can also be used as a reverse proxy, load balancer and HTTP cache and run on [Linux](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/#installing-prebuilt-debian-packages), [macOS](http://formulae.brew.sh/formula/nginx) and [Windows](http://nginx.org/en/docs/windows.html).
 
-How to initially setup Nginx and generate your SSL certificates will depend on what system you are using. [This guide](https://webcodr.io/2018/02/nginx-reverse-proxy-on-raspberry-pi-with-lets-encrypt/) shows how to get Nginx and Let's Encrypt up and running on Debian Linux / Raspbian. **Assistance with your personal reverse proxy setup is not in scope of this project. This is not a guide explaining how to setup Nginx or Let's Encrypt. Do not use the issue tracker to raise issues related to this.**
+How to initially setup Nginx and generate your SSL certificates will depend on what system you are using. [This guide](https://webcodr.io/2018/02/nginx-reverse-proxy-on-raspberry-pi-with-lets-encrypt/) shows how to get Nginx and Let's Encrypt up and running on Debian Linux / Raspbian.
+
+**Assistance with your personal reverse proxy setup is not in scope of this project. This is not a guide explaining how to setup Nginx or Let's Encrypt. Do not use the issue tracker to raise issues related to this.**
 
 Once you have Nginx and an SSL certificate installed on your system create a new vhost config:
 
