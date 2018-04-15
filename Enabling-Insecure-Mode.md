@@ -1,0 +1,1 @@
+To enable accessory control Homebridge must be running in insecure mode.
