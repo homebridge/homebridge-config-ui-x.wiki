@@ -2,4 +2,26 @@
 
 *Insecure mode, as it's name suggests, is not secure. Anyone with network access to your Homebridge server port and pin will be able to control your accessories. Unless exposing the Homebridge port to the internet, this will generally not be a problem as access will be limited to people already on your local network. Remote access via a home hub (Apple TV, iPad, HomePod etc.) will still be secure. Enable at your own risk.*
 
-### 
+### Command Line
+
+Add the `-I` flag:
+
+```
+homebridge -I
+```
+
+### Systemd
+
+If you have configured Homebridge to start using `systemd` by following [the guide on the offical wiki](https://github.com/nfarina/homebridge/wiki/Running-Homebridge-on-a-Raspberry-Pi#running-homebridge-on-bootup) then you can enable insecure mode by adding `-I` to the `HOMEBRIDGE_OPTS` variable in your `/etc/default/homebridge` file.
+
+Example:
+
+```
+# Defaults / Configuration options for homebridge
+# The following settings tells homebridge where to find the config.json file and where to persist the data (i.e. pairing and others)
+HOMEBRIDGE_OPTS=-U /var/lib/homebridge -I
+
+# If you uncomment the following line, homebridge will log more 
+# You can display this via systemd's journalctl: journalctl -f -u homebridge
+# DEBUG=*
+```
