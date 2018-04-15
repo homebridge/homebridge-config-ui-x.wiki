@@ -34,6 +34,7 @@ Click the Docker logo on the menu bar -> Settings.
 
 ![Homebridge Config UI X Docker Settings](https://raw.githubusercontent.com/oznu/homebridge-config-ui-x/master/screenshots/homebridge-config-ui-x-docker-settings.png)
 
+
 ### Other Configurations
 
 Configurations that use other process supervisors such as `init.d`, `pm2` or `screen` can also enable insecure mode just by adding `-I` to the startup command.
