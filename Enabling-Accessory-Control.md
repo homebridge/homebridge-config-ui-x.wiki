@@ -25,3 +25,15 @@ HOMEBRIDGE_OPTS=-U /var/lib/homebridge -I
 # You can display this via systemd's journalctl: journalctl -f -u homebridge
 # DEBUG=*
 ```
+
+### Docker
+
+If running this plugin in the [oznu/homebridge](https://github.com/oznu/docker-homebridge) Docker image you can enable insecure mode from the user interface provided by this plugin. 
+
+Click the Docker logo on the menu bar -> Settings.
+
+![Homebridge Config UI X Docker Settings](https://raw.githubusercontent.com/oznu/homebridge-config-ui-x/master/screenshots/homebridge-config-ui-x-docker-settings.png)
+
+### Other Configurations
+
+Configurations that use other process supervisors such as `init.d`, `pm2` or `screen` can also enable insecure mode just by adding `-I` to the startup command.
