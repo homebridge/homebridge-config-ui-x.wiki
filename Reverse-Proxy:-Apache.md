@@ -1,3 +1,5 @@
+This template can be used when configuring Apache as a reverse proxy for homebridge-config-ui-x:
+
 ```xml
 <VirtualHost 10.0.69.116:80>
         ServerName homebridge.domain.com
