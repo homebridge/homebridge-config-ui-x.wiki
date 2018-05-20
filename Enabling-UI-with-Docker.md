@@ -4,7 +4,9 @@ Homebridge Config UI X is supported by the [oznu/homebridge](https://github.com/
 
 To enable Homebridge Config UI X start the container with the `HOMEBRIDGE_CONFIG_UI=1` environment variable.
 
-*This plugin will run as seperate process to Homebridge when using Docker. This allows you to still access the web interface even if Homebridge is failing to start due to a config or plugin problem. **For this reason you do not need to (and should not) add homebridge-config-ui-x related config to your `config.json` when using this plugin with docker.***
+*This plugin will run as seperate process to Homebridge when using Docker. This allows you to still access the web interface even if Homebridge is failing to start due to a config or plugin problem. 
+
+~~For this reason you do not need to (and should not) add homebridge-config-ui-x related config to your `config.json` when using this plugin with docker.~~ From version 3.5.5 onwards, when using an up-to-date version of oznu/homebridge, configuring the UI using the `config.json` is supported.
 
 #### Example:
 
