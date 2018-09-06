@@ -17,7 +17,7 @@ This template can be used when configuring Apache as a reverse proxy for homebri
                 RewriteEngine on
                 RewriteCond %{HTTP:UPGRADE} ^WebSocket$ [NC]
                 RewriteCond %{HTTP:CONNECTION} Upgrade$ [NC]
-                RewriteRule .* ws://localhost:8080{REQUEST_URI} [P]
+                RewriteRule .* ws://localhost:8080/{REQUEST_URI} [P]
         </Location>
 </VirtualHost>
 ```
