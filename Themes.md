@@ -29,5 +29,5 @@ Current themes:
 | Orange | orange |
 | Amber | amber |
 | Grey | grey |
-| Brown | Brown |
+| Brown | brown |
 | Dark Mode | dark-mode |
