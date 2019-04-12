@@ -1,1 +1,159 @@
-This guide will show you how to setup Homebridge and Homebridge Config UI X using `systemd` on Raspbian, Ubuntu or Debian based Linux.
+This guide will show you how to setup [Homebridge](https://github.com/nfarina/homebridge) and [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) using `systemd` on Raspbian, Ubuntu or Debian based Linux.
+
+## Step 1: Assume Root
+
+All the steps in this guide assume you are running as the `root` user.
+
+```shell
+sudo su
+```
+
+## Step 2: Install Node.js and Homebridge
+
+Install the LTS version of Node.js from the official repository, as well as additional dependencies:
+
+```shell
+curl -sL https://deb.nodesource.com/setup_10.x | bash -
+apt-get install -y nodejs gcc g++ make python
+```
+
+Now install Homebridge and Homebridge Config UI X:
+
+```
+npm install -g --unsafe-perm homebridge@latest homebridge-config-ui-x@latest
+```
+
+## Step 3: Create Homebridge Service User
+
+This is the user Homebridge will run under.
+
+```shell
+useradd -m --system homebridge
+```
+
+This user will require password-less sudo permissions, to safely update your `/etc/sudoers` file run this command:
+
+```shell
+echo 'homebridge    ALL=(ALL) NOPASSWD: ALL' | sudo EDITOR='tee -a' visudo
+```
+
+## Step 4: Create Homebridge Storage Directory
+
+This is where Homebridge will store all it's config and cache. Other plugins may also use this directory to store persistent data.
+
+```shell
+mkdir -p /var/lib/homebridge
+```
+
+## Step 5: Create Default config.json
+
+Use the following command to create the default `config.json` file:
+
+**Copy and paste this entire block into the terminal as one command!**
+
+```shell
+cat >/var/lib/homebridge/config.json <<EOL
+{
+    "bridge": {
+        "name": "Homebridge",
+        "username": "CB:22:3D:E2:CE:31",
+        "port": 51826,
+        "pin": "033-44-254"
+    },
+    "accessories": [],
+    "platforms": [
+        {
+            "name": "Config",
+            "port": 8080,
+            "auth": "form",
+            "theme": "teal",
+            "restart": "sudo -n systemctl restart homebridge",
+            "tempUnits": "c",
+            "sudo": true,
+            "log": {
+                "method": "systemd"
+            },
+            "platform": "config"
+        }
+    ]
+}
+EOL
+```
+
+## Step 6: Create Systemd Service
+
+Use the command below to create the required `/etc/systemd/system/homebridge.service` file:
+
+**Copy and paste this entire block into the terminal as one command!**
+
+```shell
+cat >/etc/systemd/system/homebridge.service <<EOL
+[Unit]
+Description=Homebridge
+After=syslog.target network-online.target
+
+[Service]
+Type=simple
+User=homebridge
+EnvironmentFile=/etc/default/homebridge
+ExecStart=$(which homebridge) \$HOMEBRIDGE_OPTS
+Restart=on-failure
+RestartSec=3
+KillMode=process
+CapabilityBoundingSet=CAP_IPC_LOCK CAP_NET_ADMIN CAP_NET_BIND_SERVICE CAP_NET_RAW CAP_SETGID CAP_SETUID CAP_SYS_CHROOT CAP_CHOWN CAP_FOWNER CAP_DAC_OVERRIDE CAP_AUDIT_WRITE CAP_SYS_ADMIN
+AmbientCapabilities=CAP_NET_RAW
+
+[Install]
+WantedBy=multi-user.target
+EOL
+```
+
+Use the command below to create the required `/etc/default/homebridge` file:
+
+**Copy and paste this entire block into the terminal as one command!**
+
+```shell
+cat >/etc/default/homebridge <<EOL
+# Defaults / Configuration options for homebridge
+# The following settings tells homebridge where to find the config.json file and where to persist the data (i.e. pairing and others)
+HOMEBRIDGE_OPTS=-U /var/lib/homebridge -I
+
+# If you uncomment the following line, homebridge will log more
+# You can display this via systemd's journalctl: journalctl -f -u homebridge
+# DEBUG=*
+
+# To enable web terminals via homebridge-config-ui-x uncomment the following line
+# HOMEBRIDGE_CONFIG_UI_TERMINAL=1
+EOL
+```
+
+## Step 7: Fix Permissions
+
+Ensure the `homebridge` user can access the storage directory:
+
+```shell
+chown -R homebridge: /var/lib/homebridge
+```
+
+## Step 8: Reload Systemd and Start Homebridge
+
+This will ensure Homebridge starts on boot:
+
+```shell
+systemctl daemon-reload
+systemctl enable homebridge
+systemctl start homebridge
+```
+
+## Step 9: Manage and Configure Homebridge
+
+To manage Homebridge go to `http://<ip of server>:8080` in your browser. For example, `http://192.168.1.20:8080`. From here you can install, remove and update plugins, modify the Homebridge config.json and restart Homebridge.
+
+The default username is **admin** with password **admin**. Remember you will need to restart Homebridge to apply any changes you make to the `config.json`.
+
+The Homebridge logs can be viewed using the web interface, but if you need to view them via the terminal run:
+
+```
+sudo journalctl -f -u homebridge
+```
+
