@@ -15,7 +15,30 @@ Install the LTS version of Node.js from the official repository, as well as addi
 ```shell
 curl -sL https://deb.nodesource.com/setup_10.x | bash -
 apt-get install -y nodejs gcc g++ make python
+
+# test node is working
+node -v
 ```
+
+<details>
+<summary>Raspberry Pi 1 and Zero users click here for alternative Node.js installation instructions.</summary>
+<br>
+
+> The installation of Node.js on arm32v6 devices such as the Raspberry Pi 1 and Raspberry Pi Zero is not supported by the official repository using the steps below. Instead use the following commands to install Node.js.
+
+```shell
+# update repos and install deps
+apt-get update
+apt-get install -y gcc g++ make python
+
+# install node and npm
+curl -Lsf "https://nodejs.org/dist/v10.15.3/node-v10.15.3-linux-armv6l.tar.gz" | tar xzf - -C /usr/local --strip-components=1 --no-same-owner
+
+# test node is working
+node -v
+```
+
+</details>
 
 Now install Homebridge and Homebridge Config UI X:
 
