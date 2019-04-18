@@ -182,6 +182,6 @@ sudo journalctl -f -u homebridge
 
 ## Optional: Run Homebridge Config UI X in Standalone Mode
 
-Homebridge Config UI X has the ability to run in Standalone Mode. When this mode is enabled the UI will run as a separate service to Homebridge. The main advantage of this is, should Homebridge be crashing due to a bad config or some other reason, you will still be able to access the UI to view the logs and restore a config backup.
+Homebridge Config UI X has the ability to run in Standalone Mode. When this mode is enabled the UI will run as a separate service to Homebridge. The main advantage of this is, should Homebridge be crashing due to a bad config or some other reason, you will still be able to access the UI to view the logs or restore a config backup.
 
 https://github.com/oznu/homebridge-config-ui-x/wiki/Standalone-Mode#configure-standalone-mode-with-systemd
