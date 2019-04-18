@@ -18,7 +18,7 @@ This template can be used when configuring Apache as a reverse proxy for homebri
 </VirtualHost>
 ```
 
-```
+```apache
 # Ensure these modules are loaded somewhere in your httpd.conf
 LoadModule rewrite_module modules/mod_rewrite.so
 LoadModule proxy_module modules/mod_proxy.so
