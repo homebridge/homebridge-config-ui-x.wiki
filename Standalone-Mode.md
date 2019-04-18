@@ -1,4 +1,4 @@
-[Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x)  has the ability to run in **Standalone Mode**. When this mode is enabled the UI will run as a separate service to Homebridge. The main advantage of this is, should Homebridge be crashing due to a bad config or some other reason, you will still be able to access the UI to view the logs or restore a config backup.
+[Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) has the ability to run in **Standalone Mode**. When this mode is enabled the UI will run as a separate service to Homebridge. The main advantage of this is, should Homebridge be crashing due to a bad config or some other reason, you will still be able to access the UI to view the logs or restore a config backup.
 
 > [oznu/homebridge](https://github.com/oznu/docker-homebridge) docker users: You are already running in standalone mode if you [enabled the UI using the supported method](https://github.com/oznu/homebridge-config-ui-x/wiki/Enabling-UI-with-Docker).
 
