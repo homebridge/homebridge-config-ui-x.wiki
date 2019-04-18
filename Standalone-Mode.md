@@ -4,7 +4,7 @@
 
 ## How It Works
 
-After installing `homebridge-config-ui-x` globally using `npm`, you can start the UI in the same way you start `homebridge`. You should the same command line parameters you are passing to `homebridge` to `homebridge-config-ui-x`:
+After installing `homebridge-config-ui-x` globally using `npm`, you can start the UI in the same way you start `homebridge`. You should pass the same command line parameters you are passing to `homebridge` to `homebridge-config-ui-x`:
 
 ```shell
 # Example: if you start homebridge like this:
