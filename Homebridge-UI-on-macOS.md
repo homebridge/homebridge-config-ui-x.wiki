@@ -2,7 +2,7 @@ This guide will show you how to setup [Homebridge](https://github.com/nfarina/ho
 
 ## Step 1: Install Homebrew
 
-[Homebrew](https://brew.sh/) is a package manager for macOS. You may be prompted to install some xcode utilities, ensure this completes successfully. 
+[Homebrew](https://brew.sh/) is a package manager for macOS. You may be prompted to install some xcode utilities, ensure this completes successfully before proceeding to the next step.
 
 ```shell
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
