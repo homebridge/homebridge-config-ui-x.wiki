@@ -109,7 +109,7 @@ To stop Homebridge:
 launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist
 ```
 
-## Step 9: Manage and Configure Homebridge
+## Step 8: Manage and Configure Homebridge
 
 To manage Homebridge go to `http://localhost:8080` in your browser. From here you can install, remove and update plugins, modify the Homebridge `config.json` and restart Homebridge.
 
