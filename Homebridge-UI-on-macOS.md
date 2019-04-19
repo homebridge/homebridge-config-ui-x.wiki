@@ -120,3 +120,27 @@ The Homebridge logs can be viewed using the web interface, but if you need to vi
 ```
 tail -f ~/.homebridge/logfile.log
 ```
+
+## Uninstall Steps
+
+Remove `launchctl` service:
+
+```shell
+# stop homebridge
+launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist
+
+# remove service
+rm -rf ~/Library/LaunchAgents/com.homebridge.server.plist
+```
+
+Uninstall Homebridge and Homebridge Config UI X:
+
+```
+npm uninstall -g homebridge homebridge-config-ui-x
+```
+
+Uninstall Node.js:
+
+```
+brew remove node
+```
