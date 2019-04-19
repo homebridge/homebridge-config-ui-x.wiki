@@ -8,7 +8,7 @@ This guide will show you how to setup [Homebridge](https://github.com/nfarina/ho
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-## Step 2: Install Node
+## Step 2: Install Node.js
 
 Install Node.js using `brew`:
 
