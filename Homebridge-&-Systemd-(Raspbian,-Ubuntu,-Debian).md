@@ -185,3 +185,17 @@ sudo journalctl -f -u homebridge
 Homebridge Config UI X has the ability to run in Standalone Mode. When this mode is enabled the UI will run as a separate service to Homebridge. The main advantage of this is, should Homebridge be crashing due to a bad config or some other reason, you will still be able to access the UI to view the logs or restore a config backup.
 
 https://github.com/oznu/homebridge-config-ui-x/wiki/Standalone-Mode#configure-standalone-mode-with-systemd
+
+## Major Node.js Version Updates
+
+This guide provides instructions on how to install the current stable LTS version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in Step 2.
+
+After doing a major update to Node.js you will need to reinstall the plugin:
+
+```shell
+# cleanup
+sudo npm uninstall -g homebridge-config-ui-x
+
+# reinstall
+sudo npm install -g --unsafe-perm homebridge-config-ui-x
+```
