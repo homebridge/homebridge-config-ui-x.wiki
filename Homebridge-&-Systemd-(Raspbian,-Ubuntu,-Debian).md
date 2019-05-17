@@ -188,7 +188,7 @@ https://github.com/oznu/homebridge-config-ui-x/wiki/Standalone-Mode#configure-st
 
 ## Major Node.js Version Updates
 
-This guide provides instructions on how to install the current stable LTS version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in Step 2.
+This guide provides instructions on how to install the current stable LTS version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in Step 2 (this guide will be updated for each LTS).
 
 After doing a major update to Node.js you will need to reinstall the plugin:
 
