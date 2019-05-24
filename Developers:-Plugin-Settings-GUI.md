@@ -285,10 +285,11 @@ Plugin authors can display additional content in the user interface above and be
 Things to keep in mind when creating displays:
 
 * Keep it short. Screen real estate is limited, rather than displaying your entire setup guide it might be better to provide a link to your wiki instead.
-* Remote images are supported when using the full image URI. You should only load images via HTTPS.
+* Remote images are supported when using the full image URI.
+  * Images may only be loaded from `https://raw.githubusercontent.com`.
 * Absolutely no HTML tags. GitHub flavoured markdown supports some html tags such as `a` and `img`. We do not, these tags will not be rendered in the interface.
 * Custom JavaScript is not supported anywhere.
-* The users privacy - do not add tracking images.
+
 
 ## Simple Example
 
