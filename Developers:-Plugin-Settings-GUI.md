@@ -499,6 +499,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-neato](https://github.com/naofireblade/homebridge-neato/blob/master/config.schema.json)
 * [homebridge-daikin-esp8266](https://github.com/oznu/homebridge-daikin-esp8266/blob/master/config.schema.json)
 * [homebridge-esp-pir](https://github.com/oznu/homebridge-esp-pir/blob/master/config.schema.json)
+* [homebridge-esp8266-fan](https://github.com/oznu/homebridge-esp8266-fan/blob/master/config.schema.json)
 
 [homebridge-zp](https://github.com/ebaauw/homebridge-zp/blob/master/config.schema.json) screenshot:
 
