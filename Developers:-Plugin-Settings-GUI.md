@@ -502,3 +502,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 [homebridge-zp](https://github.com/ebaauw/homebridge-zp/blob/master/config.schema.json) screenshot:
 
 ![image](https://user-images.githubusercontent.com/3979615/58320194-77983480-7e5e-11e9-868f-02187490b78b.png)
+
+[homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x/blob/master/config.schema.json) screenshot:
+
+![image](https://user-images.githubusercontent.com/3979615/58321022-559fb180-7e60-11e9-89f1-ddf9a3444637.png)
