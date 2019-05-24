@@ -1,7 +1,8 @@
 Plugin authors can publish a `config.schema.json` which defines the config their plugin requires in the JSON Schema format (v6, v4 or v3). Homebridge Config UI X will use this file to generate a user interfaces so users can setup a plugin without having to manually manipulate the `config.json`.
 
-- [Basic Structure](#basic-structure)
+- [Enabling Support For Your Plugin](#enabling-support-for-your-plugin)
 - [Form Generator Playground](#form-generator-playground)
+- [Basic Structure](#basic-structure)
 - [Element Types](#element-types)
   * [Checkboxes](#checkboxes)
   * [Arrays](#arrays)
@@ -25,7 +26,9 @@ To add support for a GUI settings page for your plugin, all you need to do is de
 
 ![image](https://user-images.githubusercontent.com/3979615/58320524-29cffc00-7e5f-11e9-94e1-114cd77c18c4.png)
 
+## Form Generator Playground
 
+The forms are generated using [angular6-json-schema-form](https://github.com/hamzahamidi/Angular6-json-schema-form), you can test your schema and form layout using the [demonstration playground](https://hamidihamza.com/Angular6-json-schema-form/?framework=bootstrap-4).
 
 ## Basic Structure
 
@@ -59,9 +62,28 @@ To add support for a GUI settings page for your plugin, all you need to do is de
 
 *You do not need to include the `platform` or `accessory` attribute in your `schema` object. This will be automatically added based on the `pluginType`.*
 
-## Form Generator Playground
+## Default Values
 
-The forms are generated using [angular2-json-schema-form](https://www.npmjs.com/package/angular2-json-schema-form), you can test your schema and form layout using the [demonstration playground](https://angular2-json-schema-form.firebaseapp.com/?set=ng-jsf&example=ng-jsf-flex-layout&framework=bootstrap-4).
+Setting default values is a great was to ensure your users get up and running as smoothly as possible - to do this just add the `default` attribute with the desired value:
+
+```json
+{
+  "pluginAlias": "daikin-esp8266-platform",
+  "pluginType": "platform",
+  "singular": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Name",
+        "type": "string",
+        "default": "Daikin AC",
+        "required": true
+      }
+    }
+  }
+}
+```
 
 ## Element Types
 
