@@ -502,7 +502,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-unifi-occupancy-sensor](https://github.com/oznu/homebridge-unifi-occupancy-sensor/blob/master/config.schema.json)
 * [homebridge-webos-tv](https://github.com/merdok/homebridge-webos-tv/blob/master/config.schema.json)
 * [homebridge-ws](https://github.com/ebaauw/homebridge-ws/blob/master/config.schema.json)
-* [homebridge-yalesmarthomealarm](https://github.com/jak1502/homebridge-yalesmarthomealarm)
+* [homebridge-yalesmarthomealarm](https://github.com/jak1502/homebridge-yalesmarthomealarm/blob/master/config.schema.json)
 * [homebridge-zigbee](https://github.com/itsmepetrov/homebridge-zigbee/blob/master/config.schema.json)
 * [homebridge-zp](https://github.com/ebaauw/homebridge-zp/blob/master/config.schema.json)
 
