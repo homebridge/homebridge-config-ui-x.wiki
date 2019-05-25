@@ -490,17 +490,21 @@ config.users.forEach(x => users[x.key] = x.value);
 These are examples of plugins that currently implement the Plugin Settings GUI using the `config.schema.json`:
 
 * [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x/blob/master/config.schema.json)
-* [homebridge-ws](https://github.com/ebaauw/homebridge-ws/blob/master/config.schema.json)
-* [homebridge-zp](https://github.com/ebaauw/homebridge-zp/blob/master/config.schema.json)
-* [homebridge-webos-tv](https://github.com/merdok/homebridge-webos-tv/blob/master/config.schema.json)
-* [homebridge-zigbee](https://github.com/itsmepetrov/homebridge-zigbee/blob/master/config.schema.json)
-* [homebridge-unifi-occupancy-sensor](https://github.com/oznu/homebridge-unifi-occupancy-sensor/blob/master/config.schema.json)
-* [homebridge-luxtronik2](https://github.com/cbrandlehner/homebridge-luxtronik2/blob/master/config.schema.json)
-* [homebridge-neato](https://github.com/naofireblade/homebridge-neato/blob/master/config.schema.json)
 * [homebridge-daikin-esp8266](https://github.com/oznu/homebridge-daikin-esp8266/blob/master/config.schema.json)
 * [homebridge-esp-pir](https://github.com/oznu/homebridge-esp-pir/blob/master/config.schema.json)
 * [homebridge-esp8266-fan](https://github.com/oznu/homebridge-esp8266-fan/blob/master/config.schema.json)
-* [homebridge-yalesmarthomealarm] (https://github.com/jak1502/homebridge-yalesmarthomealarm)
+* [homebridge-hue](https://github.com/ebaauw/homebridge-hue/blob/master/config.schema.json)
+* [homebridge-luxtronik2](https://github.com/cbrandlehner/homebridge-luxtronik2/blob/master/config.schema.json)
+* [homebridge-music](https://github.com/ebaauw/homebridge-music/blob/master/config.schema.json)
+* [homebridge-neato](https://github.com/naofireblade/homebridge-neato/blob/master/config.schema.json)
+* [homebridge-otgw](https://github.com/ebaauw/homebridge-otgw/blob/master/config.schema.json)
+* [homebridge-p1](https://github.com/ebaauw/homebridge-p1/blob/master/config.schema.json)
+* [homebridge-unifi-occupancy-sensor](https://github.com/oznu/homebridge-unifi-occupancy-sensor/blob/master/config.schema.json)
+* [homebridge-webos-tv](https://github.com/merdok/homebridge-webos-tv/blob/master/config.schema.json)
+* [homebridge-ws](https://github.com/ebaauw/homebridge-ws/blob/master/config.schema.json)
+* [homebridge-yalesmarthomealarm](https://github.com/jak1502/homebridge-yalesmarthomealarm)
+* [homebridge-zigbee](https://github.com/itsmepetrov/homebridge-zigbee/blob/master/config.schema.json)
+* [homebridge-zp](https://github.com/ebaauw/homebridge-zp/blob/master/config.schema.json)
 
 [homebridge-zp](https://github.com/ebaauw/homebridge-zp/blob/master/config.schema.json) screenshot:
 
