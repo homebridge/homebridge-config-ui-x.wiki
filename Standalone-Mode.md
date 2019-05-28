@@ -61,7 +61,8 @@ systemctl restart homebridge
 
 Use the command below to create the required `/etc/systemd/system/homebridge-config-ui-x.service` file:
 
-**Copy and paste this entire block into the terminal as one command!**
+**Copy and paste this entire block into the terminal as one command!**<br>
+**Do not use a text editor. This template includes variables that get populated by bash as the command is executed.**
 
 ```shell
 cat >/etc/systemd/system/homebridge-config-ui-x.service <<EOL
