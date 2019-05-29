@@ -489,6 +489,7 @@ config.users.forEach(x => users[x.key] = x.value);
 
 These are examples of plugins that currently implement the Plugin Settings GUI using the `config.schema.json`:
 
+* [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa/blob/master/config.schema.json)
 * [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x/blob/master/config.schema.json)
 * [homebridge-daikin-esp8266](https://github.com/oznu/homebridge-daikin-esp8266/blob/master/config.schema.json)
 * [homebridge-esp-pir](https://github.com/oznu/homebridge-esp-pir/blob/master/config.schema.json)
