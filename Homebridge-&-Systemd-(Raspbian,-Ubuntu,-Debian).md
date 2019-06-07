@@ -32,7 +32,7 @@ apt-get update
 apt-get install -y gcc g++ make python
 
 # install node and npm
-curl -Lsf "https://nodejs.org/dist/v10.15.3/node-v10.15.3-linux-armv6l.tar.gz" | tar xzf - -C /usr/local --strip-components=1 --no-same-owner
+curl -Lsf "https://nodejs.org/dist/v10.16.0/node-v10.16.0-linux-armv6l.tar.gz" | tar xzf - -C /usr/local --strip-components=1 --no-same-owner
 
 # test node is working
 node -v
