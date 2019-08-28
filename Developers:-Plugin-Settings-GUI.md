@@ -58,7 +58,7 @@ The forms are generated using [angular6-json-schema-form](https://github.com/ham
 
 * `pluginAlias`: The plugin identifier.
 * `pluginType`: The type of plugin, valid values are `platform` or `accessory`.
-* `singular`: If set to `true` the UI will not allow the user to add more than one config block. Useful for `platform` types where only a single config block should be present.
+* `singular`: If set to `true` the UI will not allow the user to add more than one config block. This is usually used for platform plugins where only a single config block should be present.
 * `headerDisplay` and `footerDisplay`: [See Below](#header-and-footer-display) for details.
 * `form` and `display`: These attributes are optional and can be used to further customise how the interface is presented to the user, see the playground for examples.
 
