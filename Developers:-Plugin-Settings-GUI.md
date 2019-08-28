@@ -510,9 +510,9 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-zigbee](https://github.com/itsmepetrov/homebridge-zigbee/blob/master/config.schema.json)
 * [homebridge-zp](https://github.com/ebaauw/homebridge-zp/blob/master/config.schema.json)
 
-[homebridge-zp](https://github.com/ebaauw/homebridge-zp/blob/master/config.schema.json) screenshot:
+[homebridge-zp](https://github.com/ebaauw/homebridge-zp/blob/master/config.schema.json) screenshot (dark mode theme):
 
-![image](https://user-images.githubusercontent.com/3979615/58320194-77983480-7e5e-11e9-868f-02187490b78b.png)
+![image](https://user-images.githubusercontent.com/3979615/63856581-54dd6500-c9e5-11e9-8b6f-41790726d3f9.png)
 
 [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x/blob/master/config.schema.json) screenshot:
 
