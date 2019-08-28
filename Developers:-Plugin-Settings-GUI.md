@@ -26,6 +26,8 @@ To add support for a GUI settings page for your plugin, all you need to do is de
 
 ![image](https://user-images.githubusercontent.com/3979615/58320524-29cffc00-7e5f-11e9-94e1-114cd77c18c4.png)
 
+The config schema supports both **Platform** and **Accessory** plugin types.
+
 ## Form Generator Playground
 
 The forms are generated using [angular6-json-schema-form](https://github.com/hamzahamidi/Angular6-json-schema-form), you can test your schema and form layout using the [demonstration playground](https://hamidihamza.com/Angular6-json-schema-form/?framework=bootstrap-4).
