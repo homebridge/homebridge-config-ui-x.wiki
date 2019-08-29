@@ -16,11 +16,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 Before you get started, make sure you have the following ready:
 
 * A computer running an update-to-date version of Windows 10 (this guide is based on 1903).
-* Access to the PowerShell with Administrator Privileges.
-
-In this guide, whenever you are asked to open a new PowerShell window, make sure you launch it with the **Run as Administrator** option:
-
-![open-administrator-powershell](https://user-images.githubusercontent.com/3979615/62273346-ab0bc680-b480-11e9-9ab2-fc39d57f50f1.png)
+* An account with Administrator Privileges.
 
 # Install Homebridge
 
@@ -28,7 +24,7 @@ In this guide, whenever you are asked to open a new PowerShell window, make sure
 
 Download Node.js from https://nodejs.org/en/download/ and run the installer with all the default options selected.
 
-Open a new PowerShell window as administrator, then check that Node.js and NPM have installed correctly by running the following commands:
+Open a new **Node.js Command Prompt** window as administrator, then check that Node.js and NPM have installed correctly by running the following commands:
 
 ```powershell
 # test node.js is working
@@ -38,9 +34,11 @@ node -v
 npm -v
 ```
 
+![nodejs-admin-prompt](https://user-images.githubusercontent.com/3979615/63936518-51a8ae80-caa3-11e9-8035-12b6ebbb20cf.gif)
+
 ## Step 2: Install Homebridge
 
-From the PowerShell prompt, run the following command to install Homebridge and [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x):
+From the administrator Node.js command prompt, run the following command to install Homebridge and [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x):
 
 ```
 npm install -g --unsafe-perm homebridge homebridge-config-ui-x
@@ -53,6 +51,8 @@ To install Homebridge as a service we use the `hb-service` command provided by t
 ```
 hb-service install
 ```
+
+![hb-service-install](https://user-images.githubusercontent.com/3979615/63936029-34bfab80-caa2-11e9-8cd6-abfecdc540a4.gif)
 
 If you see a Windows Firewall warning, make sure you grant Node.js permissions to access your private network.
 
