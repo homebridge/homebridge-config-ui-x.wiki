@@ -497,6 +497,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-esp-pir](https://github.com/oznu/homebridge-esp-pir/blob/master/config.schema.json)
 * [homebridge-esp8266-fan](https://github.com/oznu/homebridge-esp8266-fan/blob/master/config.schema.json)
 * [homebridge-g-on-alice](https://github.com/G-On-dev/homebridge-g-on-alice/blob/master/config.schema.json)
+* [homebridge-gsh](https://github.com/oznu/homebridge-gsh/blob/master/config.schema.json)
 * [homebridge-hue](https://github.com/ebaauw/homebridge-hue/blob/master/config.schema.json)
 * [homebridge-luxtronik2](https://github.com/cbrandlehner/homebridge-luxtronik2/blob/master/config.schema.json)
 * [homebridge-music](https://github.com/ebaauw/homebridge-music/blob/master/config.schema.json)
