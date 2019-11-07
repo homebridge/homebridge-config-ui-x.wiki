@@ -34,6 +34,9 @@ Click the Docker logo on the menu bar -> Settings.
 
 ![Homebridge Config UI X Docker Settings](https://raw.githubusercontent.com/oznu/homebridge-config-ui-x/master/screenshots/homebridge-config-ui-x-docker-settings.png)
 
+### pm2
+
+If you already have a homebridge running via a pm2 task, stop it by running `pm2 stop homebridge`.  You must then delete your existing homebridge pm2 task, run `pm2 delete homebridge`.  Now that the old task is removed, run `pm2 start homebridge -- -I` to start homebridge via pm2 in insecure mode.
 
 ### Other Configurations
 
