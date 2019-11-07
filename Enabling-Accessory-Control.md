@@ -36,7 +36,21 @@ Click the Docker logo on the menu bar -> Settings.
 
 ### pm2
 
-If you already have a homebridge running via a pm2 task, stop it by running `pm2 stop homebridge`.  You must then delete your existing homebridge pm2 task, run `pm2 delete homebridge`.  Now that the old task is removed, run `pm2 start homebridge -- -I` to start homebridge via pm2 in insecure mode.
+If you already have a homebridge running via a pm2 task, stop it by running  
+
+```
+pm2 stop homebridge
+```
+
+You must then delete your existing homebridge pm2 task, run 
+```
+pm2 delete homebridge
+```
+ 
+Now that the old task is removed, run the below task to start homebridge via pm2 in insecure mode.
+```
+pm2 start homebridge -- -I
+```
 
 ### Other Configurations
 
