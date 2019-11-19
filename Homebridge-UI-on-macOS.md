@@ -24,6 +24,12 @@ npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 
 ## Step 4: Create Default config.json
 
+Ensure the `~/.homebridge` directory exists:
+
+```
+mkdir -p ~/.homebridge
+```
+
 Use the following command to create the default `config.json` file:
 
 **Copy and paste this entire block into the terminal as one command!**
@@ -56,6 +62,12 @@ EOL
 ```
 
 ## Step 6: Create Launchctl Service
+
+Ensure the `~/Library/LaunchAgents` folder exists:
+
+```
+mkdir -p ~/Library/LaunchAgents
+```
 
 Use the command below to create the required `~/Library/LaunchAgents/com.homebridge.server.plist` file:
 
