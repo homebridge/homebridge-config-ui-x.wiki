@@ -496,6 +496,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg/blob/master/config.schema.json)
 * [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x/blob/master/config.schema.json)
 * [homebridge-daikin-esp8266](https://github.com/oznu/homebridge-daikin-esp8266/blob/master/config.schema.json)
+* [homebridge-denon-tv](https://github.com/grzegorz914/homebridge-denon-tv/blob/master/config.schema.json)
 * [homebridge-dummy](https://github.com/nfarina/homebridge-dummy/blob/master/config.schema.json)
 * [homebridge-esp-irrigation-controller](https://github.com/oznu/esp-irrigation-controller/blob/master/homebridge/config.schema.json)
 * [homebridge-esp-pir](https://github.com/oznu/homebridge-esp-pir/blob/master/config.schema.json)
