@@ -21,7 +21,7 @@ sudo hb-service install --user homebridge
 
 ### macOS:
 
-On macOS you need to use `sudo` to do the initial installation. The Homebridge service will be setup using the user account you are currently logged in as.
+On macOS you need to use `sudo` to do the initial installation. The Homebridge service will be setup using the user account you are currently logged in as and does not require sudo/root privileges once setup.
 
 ```
 sudo hb-service install
