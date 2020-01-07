@@ -1,1 +1,1 @@
-Place holder for the `hb-service` command documentation
+Placeholder for the `hb-service` command documentation
