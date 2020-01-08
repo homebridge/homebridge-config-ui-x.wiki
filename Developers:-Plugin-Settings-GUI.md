@@ -502,6 +502,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-esp-pir](https://github.com/oznu/homebridge-esp-pir/blob/master/config.schema.json)
 * [homebridge-esp8266-fan](https://github.com/oznu/homebridge-esp8266-fan/blob/master/config.schema.json)
 * [homebridge-ecoplug](https://github.com/Danimal4326/homebridge-ecoplug/blob/master/config.schema.json)
+* [homebridge-eveatmo](https://github.com/skrollme/homebridge-eveatmo/blob/master/config.schema.json)
 * [homebridge-g-on-alice](https://github.com/G-On-dev/homebridge-g-on-alice/blob/master/config.schema.json)
 * [homebridge-gogogate2](https://github.com/nicoduj/homebridge-gogogate2/blob/DynamicPlatform/config.schema.json)
 * [homebridge-gsh](https://github.com/oznu/homebridge-gsh/blob/master/config.schema.json)
