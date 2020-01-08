@@ -3,6 +3,19 @@
 
 Homebridge Config UI X provides the `hb-service` command which makes it easy to setup Homebridge as a service on Linux, macOS and Windows 10.
 
+- [Requirements](#requirements)
+- [Setup a Homebridge Service](#setup-a-homebridge-service)
+    + [Linux](#linux)
+    + [macOS](#macos)
+    + [Windows 10](#windows-10)
+- [Stopping the Service](#stopping-the-service)
+- [Starting the Service](#starting-the-service)
+- [Restarting the Service](#restarting-the-service)
+- [View Logs](#view-logs)
+- [Uninstalling](#uninstalling)
+- [Multiple Instances](#multiple-instances)
+- [Homebridge UI Port](#homebridge-ui-port)
+
 # Requirements 
 
 To use the `hb-service` command you must have Homebridge and Homebridge Config UI X installed globally and be running Node.js 10 or higher.
@@ -98,4 +111,12 @@ hb-service start -S homebridge-two
 hb-service restart -S homebridge-two
 hb-service logs -S homebridge-two
 hb-service uninstall -S homebridge-two
+```
+
+# Homebridge UI Port
+
+You can set the port the Homebridge UI will use during installation using the `--port` flag. For example:
+
+```
+hb-service install --port 8080
 ```
