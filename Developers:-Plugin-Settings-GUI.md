@@ -113,6 +113,8 @@ Checkboxes return `true` or `false` and can be implimented using the Json Schema
 
 Arrays of any size are supported using the Json Schema `array` type. Arrays of objects are also supported, see the complex example below.
 
+> You need to define a "layout" to use arrays. Check out the examples at the bottom of this page.
+
 ```json
 {
   "pluginAlias": "UniFi Occupancy Sensor",
