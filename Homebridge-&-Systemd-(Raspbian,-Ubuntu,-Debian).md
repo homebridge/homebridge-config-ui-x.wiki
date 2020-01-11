@@ -93,6 +93,14 @@ To remove Homebridge and Homebridge Config UI X run:
 sudo npm uninstall -g homebridge homebridge-config-ui-x
 ```
 
+# Multiple Instances
+
+Some users like to run multiple instances of Homebridge.
+
+The `hb-service` command makes this easy to do via the `--service-name` flag.
+
+[See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
+
 # Major Node.js Version Updates
 
 This guide provides instructions on how to install the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in Step 1 (this guide will be updated for each LTS).
