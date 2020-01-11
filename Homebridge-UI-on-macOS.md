@@ -65,6 +65,8 @@ The default user is `admin` with password `admin`.
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
 </p>
 
+Review the [Configuration Reference](#configuration-reference) at the bottom of this guide.
+
 # Multiple Instances
 
 Some users like to run multiple instances of Homebridge.
