@@ -9,6 +9,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
   * [With the Homebridge Config UI X plugin](#with-the-homebridge-config-ui-x-plugin)
   * [Using the command line](#using-the-command-line)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
+- [Multiple Instances](#multiple-instances)
 - [Configuration Reference](#configuration-reference)
 
 # Prerequisites
@@ -106,6 +107,14 @@ npm uninstall -g homebridge homebridge-config-ui-x
 ```
 
 You can optionally delete all Homebridge data stored in `$HOME\.homebridge` and uninstall Node.js.
+
+# Multiple Instances
+
+Some users like to run multiple instances of Homebridge.
+
+The `hb-service` command makes this easy to do via the `--service-name` flag.
+
+[See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
 
 # Configuration Reference
 
