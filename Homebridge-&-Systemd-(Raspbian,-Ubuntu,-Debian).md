@@ -79,17 +79,6 @@ hostname -I
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
 </p>
 
-# Major Node.js Version Updates
-
-This guide provides instructions on how to install the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in Step 1 (this guide will be updated for each LTS).
-
-After doing a major update to Node.js you may need to rebuild certain plugins:
-
-```shell
-cd $(npm -g prefix)/lib/node_modules
-npm rebuild
-```
-
 # Uninstalling
 
 To remove the Homebridge service run:
@@ -102,6 +91,17 @@ To remove Homebridge and Homebridge Config UI X run:
 
 ```
 sudo npm uninstall -g homebridge homebridge-config-ui-x
+```
+
+# Major Node.js Version Updates
+
+This guide provides instructions on how to install the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in Step 1 (this guide will be updated for each LTS).
+
+After doing a major update to Node.js you may need to rebuild certain plugins:
+
+```shell
+cd $(npm -g prefix)/lib/node_modules
+npm rebuild
 ```
 
 # Configuration Reference
