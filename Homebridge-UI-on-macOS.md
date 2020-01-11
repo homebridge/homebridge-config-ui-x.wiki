@@ -67,6 +67,20 @@ The default user is `admin` with password `admin`.
 
 Review the [Configuration Reference](#configuration-reference) at the bottom of this guide.
 
+# How To Uninstall Homebridge
+
+To remove the Homebridge service run:
+
+```
+sudo hb-service uninstall
+```
+
+To remove Homebridge and Homebridge Config UI X run:
+
+```
+sudo npm uninstall -g homebridge homebridge-config-ui-x
+```
+
 # Multiple Instances
 
 Some users like to run multiple instances of Homebridge.
