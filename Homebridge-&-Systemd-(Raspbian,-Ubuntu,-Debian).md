@@ -1,4 +1,4 @@
-This guide provides step-by-step instructions to show you how to install Homebridge on Debian or Ubuntu as a service so it will automatically start on boot.
+This guide provides step-by-step instructions to show you how to install Homebridge on Debian, Ubuntu or Raspbian as a service so it will automatically start on boot.
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
