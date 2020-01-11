@@ -76,6 +76,8 @@ When setting up Homebridge as a service using this command, the UI will stay onl
 
 ## Step 3: Login to Homebridge Config UI X
 
+The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
+
 Login to the web interface by going to `http://<ip address of your server>:8581`.
 
 The default user is `admin` with password `admin`.
