@@ -6,6 +6,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
   * [Step 2: Install Homebridge and Homebridge Config UI X](#step-2-install-homebridge-and-homebridge-config-ui-x)
   * [Step 3: Login to Homebridge Config UI X](#step-3-login-to-homebridge-config-ui-x)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
+- [Multiple Instances](#multiple-instances)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
 - [Configuration Reference](#configuration-reference)
 
