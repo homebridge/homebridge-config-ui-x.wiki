@@ -64,6 +64,10 @@ This command will do everything that is required to setup Homebridge and the Hom
 
 When setting up Homebridge as a service using this command, the UI will stay online even if Homebridge is crashing due to a bad plugin or configuration error.
 
+<p align="center">
+  <img width="600px" src="https://user-images.githubusercontent.com/3979615/71888439-4291e580-3194-11ea-8687-a3d58f94ba47.gif">
+</p>
+
 ## Step 3: Login to Homebridge Config UI X
 
 Login to the web interface by going to `http://<ip address of your server>:8581`.
