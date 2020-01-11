@@ -1,6 +1,3 @@
-### This command is currently available to testers only and this page is a work-in-progress.
----
-
 Homebridge Config UI X provides the `hb-service` command which makes it easy to setup Homebridge as a service on Linux, macOS and Windows 10.
 
 - [Requirements](#requirements)
