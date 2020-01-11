@@ -68,10 +68,10 @@ The default username is **admin** with password **admin**.
 
 ## Using the command line
 
-To view your pairing QR code, you'll need to view the logs which are stored in the `$HOME\.homebridge\homebridge.log` file. You can view the from a PowerShell prompt with this command:
+To view your pairing QR code, you'll need to view the logs which are stored in the `$HOME\.homebridge\homebridge.log` file. You can view the from a Node.js command prompt with this command:
 
 ```
-cat $HOME\.homebridge\homebridge.log -Wait -Tail 200
+hb-service logs
 ```
 
 To edit your `config.json` file you can open the `$HOME\.homebridge\config.log` file in a code editor of your choosing ([VS Code](https://code.visualstudio.com/) is a good option with syntax checking).
@@ -112,4 +112,4 @@ This table contains important information about your setup. You can use the info
 | **Restart Command**   | `hb-service restart`                                       |
 | **Stop Command**      | `hb-service stop`                                          |
 | **Start Command**     | `hb-service start`                                         |
-| **View Logs Command** | `cat $HOME\.homebridge\homebridge.log -Wait -Tail 200`     |
+| **View Logs Command** | `hb-sericce logs`                                          |
