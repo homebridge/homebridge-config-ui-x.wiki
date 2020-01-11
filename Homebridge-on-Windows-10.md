@@ -70,6 +70,8 @@ The default username is **admin** with password **admin**.
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
 </p>
 
+Review the [Configuration Reference](#configuration-reference) at the bottom of this guide.
+
 ## Using the command line
 
 To view your pairing QR code, you'll need to view the logs which are stored in the `$HOME\.homebridge\homebridge.log` file. You can view the from a Node.js command prompt with this command:
