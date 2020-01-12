@@ -27,7 +27,7 @@ Download Node.js from https://nodejs.org/en/download/ and run the installer with
 
 Open a new **Node.js Command Prompt** window as administrator, then check that Node.js and NPM have installed correctly by running the following commands:
 
-```
+```bash
 # test node.js is working
 node -v
 
