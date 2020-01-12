@@ -17,6 +17,8 @@ Homebridge Config UI X provides the `hb-service` command which makes it easy to 
 
 To use the `hb-service` command you must have Homebridge and Homebridge Config UI X installed globally and be running Node.js 10 or higher.
 
+The `hb-service` command is intended for new Homebridge installations. If you already have Homebridge setup as a service using an alternative method you should not use these commands.
+
 # Setup a Homebridge Service
 
 The command to setup a service is basically the same on each platform.
