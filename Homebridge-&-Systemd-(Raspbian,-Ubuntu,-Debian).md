@@ -57,7 +57,7 @@ node -v
 Install Homebridge and Homebridge Config UI X using the following command:
 
 ```
-sudo npm install -g homebridge homebridge-config-ui-x
+sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 ```
 
 To setup Homebridge as a service that will start on boot you can use the provided `hb-service` command.
