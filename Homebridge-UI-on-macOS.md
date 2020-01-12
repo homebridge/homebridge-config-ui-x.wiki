@@ -26,7 +26,7 @@ Download Node.js from https://nodejs.org/en/download/ and run the installer with
 
 From a Terminal window test that Node.js is working:
 
-```
+```bash
 # test node.js is working
 node -v
 
