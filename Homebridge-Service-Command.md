@@ -16,6 +16,8 @@ Homebridge Config UI X provides the `hb-service` command which makes it easy to 
 
 # Features
 
+In addition to the features Homebridge Config UI X provides to all users, those who setup Homebridge using `hb-service` also get:
+
 :heavy_check_mark: &nbsp; Automatic start on boot<br/>
 :heavy_check_mark: &nbsp; Automatic restart if Homebridge crashes<br/>
 :heavy_check_mark: &nbsp; The UI remains online even if Homebridge is crashing due to a config error<br/>
