@@ -98,12 +98,6 @@
 * Default: `false`
 * Description: Tells the UI to use `sudo` for certain command such as retrieving logs, or installing plugins. See [sudo](https://github.com/oznu/homebridge-config-ui-x#sudo-mode) for more information.
 
-### temp
-
-* Type: string
-* Default: `undefined`
-* Description: The path to a file containing your CPUs current temperature information. On Raspbian this should be set to `/sys/class/thermal/thermal_zone0/temp`. If this option is not defined CPU temperature information will not be displayed in the UI.
-
 ### tempUnits
 
 * Type: string
@@ -117,9 +111,3 @@
 * Default: `teal`
 * Permitted Values: See [themes](https://github.com/oznu/homebridge-config-ui-x/wiki/Themes).
 * Description: The color scheme / theme the user interface should use.
-
-### websocketCompatibilityMode
-
-* Type: boolean
-* Default: `false`
-* Description: Set to `true` if you are having issues with the WebSocket connection. This will allow the socket.io connection to fallback to non-websocket connection modes such as polling.
