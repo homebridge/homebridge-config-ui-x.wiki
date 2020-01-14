@@ -1,5 +1,6 @@
 Homebridge Config UI X provides the `hb-service` command which makes it easy to setup Homebridge as a service on Linux, macOS and Windows 10.
 
+- [Features](#features)
 - [Requirements](#requirements)
 - [Setup a Homebridge Service](#setup-a-homebridge-service)
     + [Linux](#linux)
@@ -12,6 +13,18 @@ Homebridge Config UI X provides the `hb-service` command which makes it easy to 
 - [Uninstalling](#uninstalling)
 - [Multiple Instances](#multiple-instances)
 - [Homebridge UI Port](#homebridge-ui-port)
+
+# Features
+
+:heavy_check_mark: &nbsp; Automatic start on boot<br/>
+:heavy_check_mark: &nbsp; Automatic restart if Homebridge crashes<br/>
+:heavy_check_mark: &nbsp; The UI remains online even if Homebridge is crashing due to a config error<br/>
+:heavy_check_mark: &nbsp; Persistent logs with automatic log rotation<br/>
+:heavy_check_mark: &nbsp; Automated creation of default `config.json` and storage folders<br/>
+:heavy_check_mark: &nbsp; Syntax validation and repair of the Homebridge `config.json` on start<br/>
+:heavy_check_mark: &nbsp; The ability to set the Homebridge `-D` debug flag and `-R` remove orphans flag from the UI<br/>
+:heavy_check_mark: &nbsp; The ability to set the `DEBUG` and `NODE_OPTIONS` environment variables from the UI<br/>
+
 
 # Requirements 
 
