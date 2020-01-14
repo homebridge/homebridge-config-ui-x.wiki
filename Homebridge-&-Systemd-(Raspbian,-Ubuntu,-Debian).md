@@ -25,7 +25,10 @@ Before you get started, make sure you have the following ready:
 Install the LTS version of Node.js from the official repository, as well as additional dependencies:
 
 ```shell
+# setup repo
 curl -sL https://deb.nodesource.com/setup_12.x | sudo bash -
+
+# install Node.js
 sudo apt-get install -y nodejs gcc g++ make python
 
 # test node is working
