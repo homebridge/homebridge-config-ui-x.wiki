@@ -19,6 +19,12 @@ To use the `hb-service` command you must have Homebridge and Homebridge Config U
 
 The `hb-service` command is intended for new Homebridge installations. If you already have Homebridge setup as a service using an alternative method you should not use these commands.
 
+Full step-by-step setup guides for each platform, including instructions on how to install Node.js can be found here:
+
+* [Setup Homebridge as service on Linux](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-&-Systemd-(Raspbian,-Ubuntu,-Debian))
+* [Setup Homebridge as service on Windows 10](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-on-Windows-10)
+* [Setup Homebridge as service on macOS](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-UI-on-macOS)
+
 # Setup a Homebridge Service
 
 The command to setup a service is basically the same on each platform.
