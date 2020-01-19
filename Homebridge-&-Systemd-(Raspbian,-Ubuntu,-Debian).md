@@ -129,7 +129,7 @@ After doing a major update to Node.js you may need to rebuild certain plugins:
 
 ```shell
 cd $(npm -g prefix)/lib/node_modules
-npm rebuild
+sudo npm rebuild --unsafe-perm
 ```
 
 # Configuration Reference
