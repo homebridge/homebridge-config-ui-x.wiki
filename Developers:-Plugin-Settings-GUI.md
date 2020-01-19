@@ -490,7 +490,7 @@ config.users.forEach(x => users[x.key] = x.value);
 
 ## Advanced Requirements
 
-If you have more complex requirements than what the standard `config.schema.json` syntax can support; for example an OAUTH2 workflow, or exchanging a username and password for a token, please reach out to me (@oznu) and we can work something out.
+If you have more complex requirements than what the standard `config.schema.json` syntax can support; for example an OAUTH2 workflow, or exchanging a username and password for a token, please reach out to me ([@oznu](https://github.com/oznu)) and we can work something out.
 
 Examples of advanced implementations:
 
