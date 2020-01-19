@@ -18,6 +18,7 @@ Plugin authors can publish a `config.schema.json` which defines the config their
 - [Complex Example](#complex-example)
 - [Limitations and Workarounds](#limitations-and-workarounds)
   * [User-Defined Keys](#user-defined-keys)
+- [Advanced Requirements](#advanced-requirements)
 - [Plugins Using This](#plugins-using-this)
 
 ## Enabling Support For Your Plugin
