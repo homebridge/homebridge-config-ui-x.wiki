@@ -496,7 +496,7 @@ Examples of advanced implementations:
 
 * [homebridge-ring](https://github.com/dgreif/ring/tree/master/homebridge) - supports exchanging Ring credentials  for a `refreshToken` directly from the user interface (with 2FA support).
 * [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home) - supports an OAUTH2 workflow to retrieve a token.
-* [homebridge-gsh](https://github.com/oznu/homebridge-gsh) supports an OAUTH2 workflow to get an access token.
+* [homebridge-gsh](https://github.com/oznu/homebridge-gsh) - supports an OAUTH2 workflow to get an access token.
 
 ## Plugins Using This
 
