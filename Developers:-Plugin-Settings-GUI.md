@@ -518,6 +518,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-gogogate2](https://github.com/nicoduj/homebridge-gogogate2/blob/DynamicPlatform/config.schema.json)
 * [homebridge-gsh](https://github.com/oznu/homebridge-gsh/blob/master/config.schema.json)
 * [homebridge-harmony](https://github.com/nicoduj/homebridge-harmony/blob/Dynamic-Platform/config.schema.json)
+* [homebridge-homeconnect](https://github.com/thoukydides/homebridge-homeconnect/blob/master/config.schema.json)
 * [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home/blob/master/config.schema.json)
 * [homebridge-hue](https://github.com/ebaauw/homebridge-hue/blob/master/config.schema.json)
 * [homebridge-luxtronik2](https://github.com/cbrandlehner/homebridge-luxtronik2/blob/master/config.schema.json)
