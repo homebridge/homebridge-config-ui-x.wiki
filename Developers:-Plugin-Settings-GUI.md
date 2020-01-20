@@ -31,7 +31,7 @@ The config schema supports both **Platform** and **Accessory** plugin types.
 
 ## Form Generator Playground
 
-The forms are generated using [angular6-json-schema-form](https://github.com/hamzahamidi/Angular6-json-schema-form), you can test your schema and form layout using the [demonstration playground](https://hamidihamza.com/Angular6-json-schema-form/?framework=bootstrap-4).
+The forms are generated using [Angular JSON Schema Form](https://github.com/hamzahamidi/ajsf), you can test your schema and form layout using the [demonstration playground](https://hamidihamza.com/ajsf/?framework=bootstrap-4).
 
 ## Basic Structure
 
