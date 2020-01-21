@@ -531,6 +531,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-ring](https://github.com/dgreif/ring/blob/master/homebridge/config.schema.json)
 * [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi/blob/master/config.schema.json)
 * [homebridge-smartthings-v2](https://github.com/tonesto7/homebridge-smartthings-v2/blob/master/config.schema.json)
+* [homebridge-smartthings-tonesto7](https://github.com/tonesto7/homebridge-smartthings-tonesto7/blob/master/config.schema.json)
 * [homebridge-sunricher-wifi](https://github.com/break-pointer/homebridge-sunricher-wifi/blob/master/config.schema.json)
 * [homebridge-tesla](https://github.com/nfarina/homebridge-tesla/blob/master/config.schema.json)
 * [homebridge-tion](https://github.com/break-pointer/homebridge-tion/blob/master/config.schema.json)
