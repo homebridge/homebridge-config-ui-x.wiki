@@ -93,7 +93,7 @@ The `hb-service` command makes this easy to do via the `--service-name` flag.
 
 # Major Node.js Version Updates
 
-You can upgrade Node.js using the same method you used to install it initially in Step 1.
+You can upgrade Node.js using the same method you used to install it initially in [Step 1](#step-1-install-nodejs).
 
 After doing a major update to Node.js you may need to rebuild certain plugins:
 
