@@ -136,26 +136,30 @@ sudo npm rebuild --unsafe-perm
 
 This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
 
-|                       | File Location / Command              |
-|-----------------------|--------------------------------------|
-| **Config File Path**  | `/var/lib/homebridge/config.json`    |
-| **Storage Path**      | `/var/lib/homebridge`                |
-| **Restart Command**   | `sudo hb-service restart`            |
-| **Stop Command**      | `sudo hb-service stop`               |
-| **Start Command**     | `sudo hb-service start`              |
-| **View Logs Command** | `sudo hb-service logs`               |
+|                               | File Location / Command                  |
+|-------------------------------|------------------------------------------|
+| **Config File Path**          | `/var/lib/homebridge/config.json`        |
+| **Storage Path**              | `/var/lib/homebridge`                    |
+| **Restart Command**           | `sudo hb-service restart`                |
+| **Stop Command**              | `sudo hb-service stop`                   |
+| **Start Command**             | `sudo hb-service start`                  |
+| **View Logs Command**         | `sudo hb-service logs`                   |
+| **Systemd Service File**      | `/etc/systemd/system/homebridge.service` |
+| **Systemd Env File**          | `/etc/default/homebridge`                |
 
 <details>
 <summary>Click here for the configuration reference for setups done before January 2020</summary>
 <br>
 
-|                       | File Location / Command              |
-|-----------------------|--------------------------------------|
-| **Config File Path**  | `/var/lib/homebridge/config.json`    |
-| **Storage Path**      | `/var/lib/homebridge`                |
-| **Restart Command**   | `systemctl restart homebridge`       |
-| **Stop Command**      | `systemctl stop homebridge`          |
-| **Start Command**     | `systemctl start homebridge`         |
-| **View Logs Command** | `journalctl -f -n 100 -u homebridge` |
+|                               | File Location / Command                  |
+|-------------------------------|------------------------------------------|
+| **Config File Path**          | `/var/lib/homebridge/config.json`        |
+| **Storage Path**              | `/var/lib/homebridge`                    |
+| **Restart Command**           | `systemctl restart homebridge`           |
+| **Stop Command**              | `systemctl stop homebridge`              |
+| **Start Command**             | `systemctl start homebridge`             |
+| **View Logs Command**         | `journalctl -f -n 100 -u homebridge`     |
+| **Systemd Service File**      | `/etc/systemd/system/homebridge.service` |
+| **Systemd Env File**          | `/etc/default/homebridge`                |
 
 </details>
