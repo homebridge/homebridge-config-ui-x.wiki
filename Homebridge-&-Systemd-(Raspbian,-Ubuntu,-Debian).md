@@ -144,3 +144,18 @@ This table contains important information about your setup. You can use the info
 | **Stop Command**      | `sudo hb-service stop`               |
 | **Start Command**     | `sudo hb-service start`              |
 | **View Logs Command** | `sudo hb-service logs`               |
+
+<details>
+<summary>Click here for the previous pre-January 2019 Configuration Reference</summary>
+<br>
+
+|                       | File Location / Command              |
+|-----------------------|--------------------------------------|
+| **Config File Path**  | `/var/lib/homebridge/config.json`    |
+| **Storage Path**      | `/var/lib/homebridge`                |
+| **Restart Command**   | `systemctl restart homebridge`       |
+| **Stop Command**      | `systemctl stop homebridge`          |
+| **Start Command**     | `systemctl start homebridge`         |
+| **View Logs Command** | `journalctl -f -n 100 -u homebridge` |
+
+</details>
