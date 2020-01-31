@@ -106,15 +106,15 @@ npm rebuild --unsafe-perm
 
 This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
 
-|                                  | File Location / Command                                                  |
-|----------------------------------|--------------------------------------------------------------------------|
-| **Config File Path**             | `~/.homebridge/config.json`                                              |
-| **Storage Path**                 | `~/.homebridge`                                                          |
-| **Restart Command**              | `sudo hb-service restart`                                                |
-| **Stop Command**                 | `sudo hb-service stop`                                                   |
-| **Start Command**                | `sudo hb-service start`                                                  |
-| **View Logs Command**            | `hb-service logs `                                                       |
-| **Launchctl Service File Path**  | `/Library/LaunchDaemons/com.homebridge.server.plist`                     |
+|                                  | File Location / Command                              |
+|----------------------------------|------------------------------------------------------|
+| **Config File Path**             | `~/.homebridge/config.json`                          |
+| **Storage Path**                 | `~/.homebridge`                                      |
+| **Restart Command**              | `sudo hb-service restart`                            |
+| **Stop Command**                 | `sudo hb-service stop`                               |
+| **Start Command**                | `sudo hb-service start`                              |
+| **View Logs Command**            | `hb-service logs `                                   |
+| **Launchctl Service File**       | `/Library/LaunchDaemons/com.homebridge.server.plist` |
 
 <details>
 <summary>Click here for the configuration reference for setups done before January 2020</summary>
@@ -128,6 +128,6 @@ This table contains important information about your setup. You can use the info
 | **Stop Command**                 | `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`    |
 | **Start Command**                | `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist`      |
 | **View Logs Command**            | `tail -f ~/.homebridge/homebridge.log`                                   |
-| **Launchctl Service File Path**  | `~/Library/LaunchAgents/com.homebridge.server.plist`                     |
+| **Launchctl Service File**       | `~/Library/LaunchAgents/com.homebridge.server.plist`                     |
 
 </details>
