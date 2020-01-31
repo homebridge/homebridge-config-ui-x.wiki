@@ -511,6 +511,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-daikin-esp8266](https://github.com/oznu/homebridge-daikin-esp8266/blob/master/config.schema.json)
 * [homebridge-denon-tv](https://github.com/grzegorz914/homebridge-denon-tv/blob/master/config.schema.json)
 * [homebridge-dummy](https://github.com/nfarina/homebridge-dummy/blob/master/config.schema.json)
+* [homebridge-dyson-pure-cool](https://github.com/lukasroegner/homebridge-dyson-pure-cool/blob/master/config.schema.json)
 * [homebridge-esp-irrigation-controller](https://github.com/oznu/esp-irrigation-controller/blob/master/homebridge/config.schema.json)
 * [homebridge-esp-pir](https://github.com/oznu/homebridge-esp-pir/blob/master/config.schema.json)
 * [homebridge-esp8266-fan](https://github.com/oznu/homebridge-esp8266-fan/blob/master/config.schema.json)
