@@ -116,7 +116,7 @@ This table contains important information about your setup. You can use the info
 | **View Logs Command** | `hb-service logs `                                                       |
 
 <details>
-<summary>Click here for the pre-January 2020 configuration reference</summary>
+<summary>Click here for the configuration reference for setups done before January 2020</summary>
 <br>
 
 |                       | File Location / Command                                                  |
