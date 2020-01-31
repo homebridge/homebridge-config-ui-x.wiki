@@ -114,3 +114,18 @@ This table contains important information about your setup. You can use the info
 | **Stop Command**      | `sudo hb-service stop`                                                   |
 | **Start Command**     | `sudo hb-service start`                                                  |
 | **View Logs Command** | `hb-service logs `                                                       |
+
+<details>
+<summary>Click here for the previous pre-January 2019 configuration reference</summary>
+<br>
+
+|                       | File Location / Command                                                  |
+|-----------------------|--------------------------------------------------------------------------|
+| **Config File Path**  | `~/.homebridge/config.json`                                              |
+| **Storage Path**      | `~/.homebridge`                                                          |
+| **Restart Command**   | Run the stop and start commands                                          |
+| **Stop Command**      | `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`    |
+| **Start Command**     | `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist`      |
+| **View Logs Command** | `tail -f ~/.homebridge/homebridge.log`                                   |
+
+</details>
