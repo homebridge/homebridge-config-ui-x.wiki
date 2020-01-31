@@ -136,15 +136,6 @@ sudo npm rebuild --unsafe-perm
 
 This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
 
-|                       | File Location / Command              |
-|-----------------------|--------------------------------------|
-| **Config File Path**  | `/var/lib/homebridge/config.json`    |
-| **Storage Path**      | `/var/lib/homebridge`                |
-| **Restart Command**   | `sudo hb-service restart`            |
-| **Stop Command**      | `sudo hb-service stop`               |
-| **Start Command**     | `sudo hb-service start`              |
-| **View Logs Command** | `sudo hb-service logs`               |
-
 <details>
 <summary>Click here for the previous pre-January 2019 Configuration Reference</summary>
 <br>
@@ -159,3 +150,12 @@ This table contains important information about your setup. You can use the info
 | **View Logs Command** | `journalctl -f -n 100 -u homebridge` |
 
 </details>
+
+|                       | File Location / Command              |
+|-----------------------|--------------------------------------|
+| **Config File Path**  | `/var/lib/homebridge/config.json`    |
+| **Storage Path**      | `/var/lib/homebridge`                |
+| **Restart Command**   | `sudo hb-service restart`            |
+| **Stop Command**      | `sudo hb-service stop`               |
+| **Start Command**     | `sudo hb-service start`              |
+| **View Logs Command** | `sudo hb-service logs`               |
