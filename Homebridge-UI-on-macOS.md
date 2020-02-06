@@ -98,8 +98,7 @@ You can upgrade Node.js using the same method you used to install it initially i
 After doing a major update to Node.js you may need to rebuild certain plugins:
 
 ```shell
-cd $(npm -g prefix)/lib/node_modules
-npm rebuild --unsafe-perm
+sudo hb-service rebuild
 ```
 
 # Configuration Reference
