@@ -128,8 +128,7 @@ This guide provides instructions on how to install the [current stable LTS](http
 After doing a major update to Node.js you may need to rebuild certain plugins:
 
 ```shell
-cd $(sudo npm -g prefix)/lib/node_modules
-sudo npm rebuild --unsafe-perm
+sudo hb-service rebuild
 ```
 
 # Configuration Reference
