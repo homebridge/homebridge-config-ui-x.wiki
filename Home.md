@@ -11,7 +11,7 @@ These guides will show you how to setup Homebridge and Homebridge Config UI X as
 * [Setup Homebridge as service on Windows 10](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-on-Windows-10)
 * [Setup Homebridge as service on macOS](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-UI-on-macOS)
 * [Setup Homebridge using Docker](https://github.com/nfarina/homebridge/wiki/Install-Homebridge-on-Docker)
-* [Setup Homebridge on a Synology DSM](https://github.com/oznu/homebridge-syno-spk#synology-package-for-homebridge-docker)
+* [Setup Homebridge on a Synology NAS](https://github.com/oznu/homebridge-syno-spk#synology-package-for-homebridge-docker)
 
 # Homebridge Service Helper
 
