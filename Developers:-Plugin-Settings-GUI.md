@@ -504,6 +504,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 
 * [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa/blob/master/config.schema.json)
 * [homebridge-automower](https://github.com/nicoduj/homebridge-automower/blob/master/config.schema.json)
+* [homebridge-bravia](https://github.com/normen/homebridge-bravia/blob/master/config.schema.json)
 * [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg/blob/master/config.schema.json)
 * [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x/blob/master/config.schema.json)
 * [homebridge-connex](https://github.com/NorthernMan54/homebridge-connex/blob/master/config.schema.json)
@@ -525,6 +526,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home/blob/master/config.schema.json)
 * [homebridge-honeywell-leak](https://github.com/sunoo/homebridge-honeywell-leak/blob/master/config.schema.json)
 * [homebridge-hue](https://github.com/ebaauw/homebridge-hue/blob/master/config.schema.json)
+* [homebridge-landroid](https://github.com/normen/homebridge-landroid/blob/master/config.schema.json)
 * [homebridge-luxtronik2](https://github.com/cbrandlehner/homebridge-luxtronik2/blob/master/config.schema.json)
 * [homebridge-meross](https://github.com/donavanbecker/homebridge-meross/blob/master/config.schema.json)
 * [homebridge-mi-hygrothermograph](https://github.com/hannseman/homebridge-mi-hygrothermograph/blob/master/config.schema.json)
@@ -534,6 +536,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-otgw](https://github.com/ebaauw/homebridge-otgw/blob/master/config.schema.json)
 * [homebridge-p1](https://github.com/ebaauw/homebridge-p1/blob/master/config.schema.json)
 * [homebridge-pihole](https://github.com/arendruni/homebridge-pihole/blob/master/config.schema.json)
+* [homebridge-platform-maxcube](https://github.com/normen/homebridge-platform-maxcube/blob/master/config.schema.json)
 * [homebridge-ring](https://github.com/dgreif/ring/blob/master/homebridge/config.schema.json)
 * [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi/blob/master/config.schema.json)
 * [homebridge-sengled](https://github.com/j796160836/homebridge-sengled/blob/master/config.schema.json)
