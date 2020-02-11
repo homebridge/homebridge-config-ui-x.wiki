@@ -502,6 +502,7 @@ Examples of advanced implementations:
 
 These are examples of plugins that currently implement the Plugin Settings GUI using the `config.schema.json`:
 
+* [homebridge-433-arduino](https://github.com/normen/homebridge-433-arduino/blob/master/config.schema.json)
 * [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa/blob/master/config.schema.json)
 * [homebridge-automower](https://github.com/nicoduj/homebridge-automower/blob/master/config.schema.json)
 * [homebridge-bravia](https://github.com/normen/homebridge-bravia/blob/master/config.schema.json)
