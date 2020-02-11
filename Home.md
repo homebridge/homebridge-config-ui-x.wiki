@@ -14,7 +14,7 @@ These guides will show you how to setup Homebridge and Homebridge Config UI X as
 
 # Homebridge Service Helper
 
-Homebridge Config UI X provides a tool called `hb-service` which makes it easy to setup Homebridge as a service on Linux/Raspbian, macOS and Windows 10.
+Homebridge Config UI X provides a command called `hb-service` which makes it easy to setup Homebridge as a service on Linux/Raspbian, macOS and Windows 10.
 
 Documentation for the `hb-service` command can be found here:
 
