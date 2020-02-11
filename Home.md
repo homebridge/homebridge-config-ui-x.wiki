@@ -2,7 +2,7 @@
     <img src="https://user-images.githubusercontent.com/19808920/58770949-bd9c7900-857f-11e9-8558-5dfaffddffda.png" height="200">
 </p>
 
-# Setup Guides
+# Homebridge Setup Guides
 
 These guides will show you how to setup Homebridge and Homebridge Config UI X as a service on your platform.
 
