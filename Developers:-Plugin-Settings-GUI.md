@@ -550,6 +550,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-tydom](https://github.com/mgcrea/homebridge-tydom/blob/master/config.schema.json)
 * [homebridge-ueboom](https://github.com/alessandroaime/homebridge-ueboom/blob/master/config.schema.json)
 * [homebridge-unifi-occupancy-sensor](https://github.com/oznu/homebridge-unifi-occupancy-sensor/blob/master/config.schema.json)
+* [homebridge-videodoorbell](https://github.com/Samfox2/homebridge-videodoorbell/blob/master/config.schema.json)
 * [homebridge-webos-tv](https://github.com/merdok/homebridge-webos-tv/blob/master/config.schema.json)
 * [homebridge-ws](https://github.com/ebaauw/homebridge-ws/blob/master/config.schema.json)
 * [homebridge-xbox-tv](https://github.com/grzegorz914/homebridge-xbox-tv/blob/master/config.schema.json)
