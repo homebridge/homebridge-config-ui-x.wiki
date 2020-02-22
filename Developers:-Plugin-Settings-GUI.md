@@ -508,6 +508,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-bravia](https://github.com/normen/homebridge-bravia/blob/master/config.schema.json)
 * [homebridge-button-platform](https://github.com/Djelibeybi/homebridge-button-platform/blob/master/config.schema.json)
 * [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg/blob/master/config.schema.json)
+* [homebridge-comelit-hub](https://github.com/madchicken/homebridge-comelit-hub/blob/master/config.schema.json)
 * [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x/blob/master/config.schema.json)
 * [homebridge-connex](https://github.com/NorthernMan54/homebridge-connex/blob/master/config.schema.json)
 * [homebridge-chamberlain](https://github.com/caseywebdev/homebridge-chamberlain/blob/master/config.schema.json)
