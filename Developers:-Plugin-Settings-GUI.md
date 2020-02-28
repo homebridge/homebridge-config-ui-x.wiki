@@ -541,6 +541,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-music](https://github.com/ebaauw/homebridge-music/blob/master/config.schema.json)
 * [homebridge-neato](https://github.com/naofireblade/homebridge-neato/blob/master/config.schema.json)
 * [homebridge-nest](https://github.com/chrisjshull/homebridge-nest/blob/master/config.schema.json)
+* [homebridge-onkyo](https://github.com/ToddGreenfield/homebridge-onkyo/blob/master/config.schema.json)
 * [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv/blob/master/config.schema.json)
 * [homebridge-otgw](https://github.com/ebaauw/homebridge-otgw/blob/master/config.schema.json)
 * [homebridge-p1](https://github.com/ebaauw/homebridge-p1/blob/master/config.schema.json)
