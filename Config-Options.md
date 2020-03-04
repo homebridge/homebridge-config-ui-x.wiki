@@ -98,6 +98,12 @@
 * Default: `false`
 * Description: Tells the UI to use `sudo` for certain command such as retrieving logs, or installing plugins. See [sudo](https://github.com/oznu/homebridge-config-ui-x#sudo-mode) for more information.
 
+### temp
+
+* Type: string
+* Default: `undefined`
+* Description: The path to a file containing your CPUs current temperature information. This is only used as a backup if the CPU temperature cannot be determined automatically.
+
 ### tempUnits
 
 * Type: string
