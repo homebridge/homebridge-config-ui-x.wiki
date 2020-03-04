@@ -23,6 +23,12 @@
 * Default: `0.0.0.0`
 * Description: The IP address of the interface the UI should listen on. By default the UI will listen on all interfaces.
 
+### lang
+
+* Type: string
+* Default: `undefined`
+* Description: Set the Language the UI should use. Must be one of [these](https://github.com/oznu/homebridge-config-ui-x/tree/master/ui/src/i18n) supported languages. If not set the browser's lanugage settings will be used instead.
+
 ### log
 
 * Type: object
