@@ -535,6 +535,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-honeywell-leak](https://github.com/sunoo/homebridge-honeywell-leak/blob/master/config.schema.json)
 * [homebridge-hue](https://github.com/ebaauw/homebridge-hue/blob/master/config.schema.json)
 * [homebridge-landroid](https://github.com/normen/homebridge-landroid/blob/master/config.schema.json)
+* [homebridge-lgwebos-tv](https://github.com/grzegorz914/homebridge-lgwebos-tv/blob/master/config.schema.json)
 * [homebridge-luxtronik2](https://github.com/cbrandlehner/homebridge-luxtronik2/blob/master/config.schema.json)
 * [homebridge-meross](https://github.com/donavanbecker/homebridge-meross/blob/master/config.schema.json)
 * [homebridge-mi-hygrothermograph](https://github.com/hannseman/homebridge-mi-hygrothermograph/blob/master/config.schema.json)
