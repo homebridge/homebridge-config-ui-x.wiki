@@ -540,6 +540,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-meross](https://github.com/donavanbecker/homebridge-meross/blob/master/config.schema.json)
 * [homebridge-mi-hygrothermograph](https://github.com/hannseman/homebridge-mi-hygrothermograph/blob/master/config.schema.json)
 * [homebridge-music](https://github.com/ebaauw/homebridge-music/blob/master/config.schema.json)
+* [homebridge-mysmartblinds-bridge](https://github.com/apexad/homebridge-mysmartblinds-bridge/blob/master/config.schema.json)
 * [homebridge-neato](https://github.com/naofireblade/homebridge-neato/blob/master/config.schema.json)
 * [homebridge-nest](https://github.com/chrisjshull/homebridge-nest/blob/master/config.schema.json)
 * [homebridge-onkyo](https://github.com/ToddGreenfield/homebridge-onkyo/blob/master/config.schema.json)
