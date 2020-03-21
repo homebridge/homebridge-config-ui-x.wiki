@@ -118,8 +118,12 @@ You will also need to pass in the `--port` flag to specify which port you want t
 
 Create a new secondary instance:
 
-```
+```bash
+# macOS / Windows:
 hb-service install --service-name homebridge-two --port 8080
+
+# Linux / Raspbian:
+hb-service install --user homebridge --service-name homebridge-two --port 8080
 ```
 
 To manage your secondary instances you need to pass the `--service-name` flag each time, for example:
