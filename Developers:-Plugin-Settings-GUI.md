@@ -532,6 +532,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-gsh](https://github.com/oznu/homebridge-gsh/blob/master/config.schema.json)
 * [homebridge-harmony](https://github.com/nicoduj/homebridge-harmony/blob/Dynamic-Platform/config.schema.json)
 * [homebridge-homeconnect](https://github.com/thoukydides/homebridge-homeconnect/blob/master/config.schema.json)
+* [homebridge-homeqtt-alarm](https://github.com/nzbullet/homebridge-homeqtt-alarm/blob/master/config.schema.json)
 * [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home/blob/master/config.schema.json)
 * [homebridge-honeywell-leak](https://github.com/sunoo/homebridge-honeywell-leak/blob/master/config.schema.json)
 * [homebridge-hue](https://github.com/ebaauw/homebridge-hue/blob/master/config.schema.json)
