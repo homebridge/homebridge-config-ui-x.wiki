@@ -1,4 +1,4 @@
-Plugin authors can publish a `config.schema.json` which defines the config their plugin requires in the JSON Schema format (v6, v4 or v3). Homebridge Config UI X will use this file to generate a user interfaces so users can setup a plugin without having to manually manipulate the `config.json`.
+Plugin authors can publish a `config.schema.json` which defines the config their plugin requires in the JSON Schema format (v6, v4 or v3). Homebridge Config UI X will use this file to generate a user-interfaces so users can set up a plugin without having to manually manipulate the `config.json`.
 
 - [Enabling Support For Your Plugin](#enabling-support-for-your-plugin)
 - [Form Generator Playground](#form-generator-playground)
@@ -61,13 +61,13 @@ The forms are generated using [Angular JSON Schema Form](https://github.com/hamz
 * `pluginType`: The type of plugin, valid values are `platform` or `accessory`.
 * `singular`: If set to `true` the UI will not allow the user to add more than one config block. This is usually used for platform plugins where only a single config block should be present.
 * `headerDisplay` and `footerDisplay`: [See Below](#header-and-footer-display) for details.
-* `form` and `display`: These attributes are optional and can be used to further customise how the interface is presented to the user, see the playground for examples.
+* `form` and `display`: These attributes are optional and can be used to further customize how the interface is presented to the user, see the playground for more examples.
 
 *You do not need to include the `platform` or `accessory` attribute in your `schema` object. This will be automatically added based on the `pluginType`.*
 
 ## Default Values
 
-Setting default values is a great was to ensure your users get up and running as smoothly as possible - to do this just add the `default` attribute with the desired value:
+Setting default values is a great way to ensure your users get up and running as smoothly as possible - to do this just add the `default` attribute with the desired value:
 
 ```json
 {
@@ -92,7 +92,7 @@ Setting default values is a great was to ensure your users get up and running as
 
 ### Checkboxes
 
-Checkboxes return `true` or `false` and can be implimented using the Json Schema `boolean` type.
+Checkboxes return `true` or `false` and can be implemented using the JSON Schema `boolean` type.
 
 ```json
 {
@@ -112,7 +112,7 @@ Checkboxes return `true` or `false` and can be implimented using the Json Schema
 
 ### Arrays
 
-Arrays of any size are supported using the Json Schema `array` type. Arrays of objects are also supported, see the complex example below.
+Arrays of any size are supported using the JSON Schema `array` type. Arrays of objects are also supported, see the complex example below.
 
 ```json
 {
@@ -126,9 +126,9 @@ Arrays of any size are supported using the Json Schema `array` type. Arrays of o
         "type": "array",
         "items": {
           "title": "MAC Address",
-          "type": "string",
+          "type": "string"
         }
-      },
+      }
     }
   }
 }
@@ -136,7 +136,7 @@ Arrays of any size are supported using the Json Schema `array` type. Arrays of o
 
 ### Dropdown Select Boxes
 
-Dropdown select boxes can be implimented using the Json Schema `oneOf` attribute.
+Dropdown select boxes can be implemented using the JSON Schema `oneOf` attribute.
 
 ```json
 {
@@ -187,7 +187,7 @@ Help text can be added below each input using the `description` attribute.
 
 ### String Length
 
-The min / max string length can be set using the `minLength` and `maxLength` Json Schema attributes. Both are optional.
+The min and max string length can be set using the `minLength` and `maxLength` JSON Schema attributes. Both are optional.
 
 ```json
 {
@@ -209,7 +209,7 @@ The min / max string length can be set using the `minLength` and `maxLength` Jso
 
 ### Number Range
 
-Numeric input can be validated using the `minimum` and `maximum` Json Schema attributes. Providing both a min and max value will display a range slider to the user.
+Numeric input can be validated using the `minimum` and `maximum` JSON Schema attributes. Providing both a min and max value will display a range slider to the user.
 
 ```json
 {
@@ -231,7 +231,7 @@ Numeric input can be validated using the `minimum` and `maximum` Json Schema att
 
 ### Pattern
 
-You can validate the users input using a regex in the Json Schema `pattern` attribute.
+You can validate the user's input using a regex in the JSON Schema `pattern` attribute.
 
 ```json
 {
@@ -243,7 +243,7 @@ You can validate the users input using a regex in the Json Schema `pattern` attr
       "mac": {
         "title": "MAC Address",
         "type": "string",
-        "pattern": "^([a-f0-9]{2}:){5}[a-f0-9]{2}$"
+        "pattern": "^([A-Fa-f0-9]{2}:){5}[A-Fa-f0-9]{2}$"
       }
     }
   }
@@ -252,11 +252,11 @@ You can validate the users input using a regex in the Json Schema `pattern` attr
 
 ### Format
 
-You can also use the built in `format` types to validate the data:
+You can also use the built-in `format` types to validate the data:
 
 * `date-time`: Date representation, as defined by RFC 3339, section 5.6.
 * `email`: Internet email address, see RFC 5322, section 3.4.1.
-* `hostname`: Internet host name, see RFC 1034, section 3.1.
+* `hostname`: Internet hostname, see RFC 1034, section 3.1.
 * `ipv4`: IPv4 address, according to dotted-quad ABNF syntax as defined in RFC 2673, section 3.2.
 * `ipv6`: IPv6 address, as defined in RFC 2373, section 2.2.
 * `uri`: A universal resource identifier (URI), according to RFC3986.
@@ -290,13 +290,12 @@ Things to keep in mind when creating displays:
 * Keep it short. Screen real estate is limited, rather than displaying your entire setup guide it might be better to provide a link to your wiki instead.
 * Remote images are supported when using the full image URI.
   * Images may only be loaded from `https://raw.githubusercontent.com`.
-* Absolutely no HTML tags. GitHub flavoured markdown supports some html tags such as `a` and `img`. We do not, these tags will not be rendered in the interface.
+* Absolutely no HTML tags. GitHub flavored markdown supports some HTML tags such as `a` and `img`. We do not, these tags will not be rendered in the interface.
 * Custom JavaScript is not supported anywhere.
-
 
 ## Simple Example
 
-This example shows the the simplest `config.schema.json` example.
+This example shows the simplest `config.schema.json` example.
 
 ```json
 {
@@ -417,7 +416,7 @@ This example shows the config schema for [KhaosT/homebridge-camera-ffmpeg](https
 
 ### User-Defined Keys
 
-A small number of existing plugin configs may not work with the automatically generated forms. Specifically the Json Schema `patternProperties` attribute is not supported. The `patternProperties` attribute would be used when the plugin requires user-defined keys. Since this is not supported plugin authors should swap such config blocks to use `arrays` instead.
+A small number of existing plugin configs may not work with the automatically generated forms. Specifically, the JSON Schema `patternProperties` attribute is not supported. The `patternProperties` attribute would be used when the plugin requires user-defined keys. Since this is not supported plugin authors should swap such config blocks to use `arrays` instead.
 
 Here is an example Homebridge config block that we can't generate a form for because it depends on user-defined key names:
 
@@ -475,7 +474,7 @@ The `config.schema.json` file would then look like this:
             }
           }
         }
-      },
+      }
     }
   }
 }
@@ -490,7 +489,7 @@ config.users.forEach(x => users[x.key] = x.value);
 
 ## Advanced Requirements
 
-If you have more complex requirements than what the standard `config.schema.json` syntax can support; for example an OAUTH2 workflow, or exchanging a username and password for a token, please reach out to me ([@oznu](https://github.com/oznu)) and we can work something out.
+If you have more complex requirements than what the standard `config.schema.json` syntax can support; for example, an OAUTH2 workflow, or exchanging username and password for a token, please reach out to me ([@oznu](https://github.com/oznu)) and we can work something out.
 
 Examples of advanced implementations:
 
