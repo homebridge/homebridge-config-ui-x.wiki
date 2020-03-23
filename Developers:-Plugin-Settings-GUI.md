@@ -61,7 +61,7 @@ The forms are generated using [Angular JSON Schema Form](https://github.com/hamz
 * `pluginType`: The type of plugin, valid values are `platform` or `accessory`.
 * `singular`: If set to `true` the UI will not allow the user to add more than one config block. This is usually used for platform plugins where only a single config block should be present.
 * `headerDisplay` and `footerDisplay`: [See Below](#header-and-footer-display) for details.
-* `form` and `display`: These attributes are optional and can be used to further customize how the interface is presented to the user, see the playground for more examples.
+* `form` and `display`: These attributes are optional and can be used to further customise how the interface is presented to the user, see the playground for more examples.
 
 *You do not need to include the `platform` or `accessory` attribute in your `schema` object. This will be automatically added based on the `pluginType`.*
 
@@ -290,7 +290,7 @@ Things to keep in mind when creating displays:
 * Keep it short. Screen real estate is limited, rather than displaying your entire setup guide it might be better to provide a link to your wiki instead.
 * Remote images are supported when using the full image URI.
   * Images may only be loaded from `https://raw.githubusercontent.com`.
-* Absolutely no HTML tags. GitHub flavored markdown supports some HTML tags such as `a` and `img`. We do not, these tags will not be rendered in the interface.
+* Absolutely no HTML tags. GitHub flavoured markdown supports some HTML tags such as `a` and `img`. We do not, these tags will not be rendered in the interface.
 * Custom JavaScript is not supported anywhere.
 
 ## Simple Example
