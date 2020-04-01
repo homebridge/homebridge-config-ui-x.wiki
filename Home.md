@@ -6,6 +6,7 @@
 
 These guides will show you how to setup Homebridge and Homebridge Config UI X as a service on your platform.
 
+* [Setup Homebridge using the official Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started)
 * [Setup Homebridge as service a Raspberry Pi (Raspbian)](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-&-Systemd-(Raspbian,-Ubuntu,-Debian))
 * [Setup Homebridge as service on Linux (Debian/Ubuntu)](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-&-Systemd-(Raspbian,-Ubuntu,-Debian))
 * [Setup Homebridge as service on Windows 10](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-on-Windows-10)
