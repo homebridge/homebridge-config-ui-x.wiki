@@ -504,6 +504,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-433-arduino](https://github.com/normen/homebridge-433-arduino/blob/master/config.schema.json)
 * [homebridge-aladdin-connect-garage-door](https://github.com/iAnatoly/homebridge-aladdin-connect-garage-door/blob/master/config.schema.json)
 * [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa/blob/master/config.schema.json)
+* [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-remote/blob/master/config.schema.json)
 * [homebridge-automation-chromecast](https://github.com/paolotremadio/homebridge-automation-chromecast/blob/master/config.schema.json)
 * [homebridge-automower](https://github.com/nicoduj/homebridge-automower/blob/master/config.schema.json)
 * [homebridge-blink](https://github.com/jonathandann/homebridge-blink/blob/master/config.schema.json)
