@@ -552,6 +552,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-p1](https://github.com/ebaauw/homebridge-p1/blob/master/config.schema.json)
 * [homebridge-pihole](https://github.com/arendruni/homebridge-pihole/blob/master/config.schema.json)
 * [homebridge-platform-maxcube](https://github.com/normen/homebridge-platform-maxcube/blob/master/config.schema.json)
+* [homebridge-platform-wemo](https://github.com/rudders/homebridge-platform-wemo/blob/master/config.schema.json)
 * [homebridge-ring](https://github.com/dgreif/ring/blob/master/homebridge/config.schema.json)
 * [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi/blob/master/config.schema.json)
 * [homebridge-sengled](https://github.com/j796160836/homebridge-sengled/blob/master/config.schema.json)
