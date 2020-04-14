@@ -7,6 +7,7 @@ Plugin authors can publish a `config.schema.json` which defines the config their
   * [Checkboxes](#checkboxes)
   * [Arrays](#arrays)
   * [Dropdown Select Boxes](#dropdown-select-boxes)
+  * [Typeahead Data Lists](#typeahead-data-lists)
 - [Help Text](#help-text)
 - [Validators](#validators)
   * [String Length](#string-length)
@@ -160,6 +161,38 @@ Dropdown select boxes can be implemented using the JSON Schema `oneOf` attribute
   }
 }
 ```
+
+### Typeahead Data Lists
+
+Datalists suggest values to the user in a similar way to drop down boxes, but still allowing the user to enter their own value if they like.
+
+```json
+{
+  "pluginAlias": "config",
+  "pluginType": "platform",
+  "schema": {
+    "type": "object",
+    "properties": {
+        "vcodec": {
+        "title": "Video Codec",
+        "type": "string",
+        "placeholder": "libx264",
+        "description": "The ffmpeg video processing codec to use.",
+        "typeahead": {
+          "source": [
+            "libx264",
+            "copy",
+            "h264_omx",
+            "h264",
+            "h264_mmal"
+          ]
+        }
+      }
+    }
+  }
+}
+```
+
 
 ## Help Text
 
