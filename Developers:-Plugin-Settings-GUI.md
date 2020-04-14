@@ -111,6 +111,42 @@ Checkboxes return `true` or `false` and can be implemented using the JSON Schema
 }
 ```
 
+```json
+"sudo": true
+```
+
+Checkboxes can also build a string of arrays from a pre-defined list. The below example will generate an array named `disabled_modes` with the values `Off`, `Home`, `Night`, or `Away` depending on which checkboxes are selected.
+
+```json
+{
+  "pluginAlias": "config",
+  "pluginType": "platform",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "disabled_modes": {
+      "title": "Disabled Modes",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "title": "Mode",
+        "type": "string",
+        "enum": [
+          "Off",
+          "Home",
+          "Night",
+          "Away"
+        ]
+      }
+    }
+  }
+}  
+```
+
+```json
+"disabled_modes": ["Off", "Night"]
+```
+
 ### Arrays
 
 Arrays of any size are supported using the JSON Schema `array` type. Arrays of objects are also supported, see the complex example below.
