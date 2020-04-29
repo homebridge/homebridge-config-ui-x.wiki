@@ -123,7 +123,7 @@ Create a new secondary instance:
 hb-service install --service-name homebridge-two --port 8080
 
 # Linux / Raspbian:
-sudo hb-service install --user homebridge --service-name homebridge-two --port 8080
+hb-service install --user homebridge --service-name homebridge-two --port 8080
 ```
 
 To manage your secondary instances you need to pass the `--service-name` flag each time, for example:
