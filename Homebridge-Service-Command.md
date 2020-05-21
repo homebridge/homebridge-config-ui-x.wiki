@@ -25,6 +25,7 @@ In addition to the features Homebridge Config UI X provides to all users, those 
 :heavy_check_mark: &nbsp; Automated creation of default `config.json` and storage folders<br/>
 :heavy_check_mark: &nbsp; Syntax validation and repair of the Homebridge `config.json` on start<br/>
 :heavy_check_mark: &nbsp; The ability to clear the Homebridge accessory cache from the UI<br/>
+:heavy_check_mark: &nbsp; The ability to selected accessories from Homebridge accessory cache from the UI<br/>
 :heavy_check_mark: &nbsp; The ability to set the Homebridge `-D` debug, `-R` remove orphans, and `-I` insecure mode flags from the UI<br/>
 :heavy_check_mark: &nbsp; The ability to set the `DEBUG` and `NODE_OPTIONS` environment variables from the UI<br/>
 
