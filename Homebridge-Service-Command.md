@@ -64,7 +64,7 @@ sudo hb-service install
 
 ### Windows 10:
 
-On Windows 10 this command needs to be run an Node.js command prompt running as Administrator. [See the full guide here](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-on-Windows-10).
+On Windows 10 this command needs to be run in a Node.js command prompt running as Administrator. [See the full guide here](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-on-Windows-10).
 
 ```
 hb-service install
