@@ -576,6 +576,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-remote/blob/master/config.schema.json)
 * [homebridge-automation-chromecast](https://github.com/paolotremadio/homebridge-automation-chromecast/blob/master/config.schema.json)
 * [homebridge-automower](https://github.com/nicoduj/homebridge-automower/blob/master/config.schema.json)
+* [homebridge-blinds-servo](https://github.com/jak1502/homebridge-blinds-servo/blob/master/config.schema.json)
 * [homebridge-blink](https://github.com/jonathandann/homebridge-blink/blob/master/config.schema.json)
 * [homebridge-bravia](https://github.com/normen/homebridge-bravia/blob/master/config.schema.json)
 * [homebridge-button-platform](https://github.com/Djelibeybi/homebridge-button-platform/blob/master/config.schema.json)
