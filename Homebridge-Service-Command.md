@@ -172,3 +172,4 @@ This command will only work when Node.js is installed in one of the following lo
 
 * `/usr/bin/node`
 * `/usr/local/bin/node`
+
