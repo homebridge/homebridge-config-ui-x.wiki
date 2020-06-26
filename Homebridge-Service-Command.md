@@ -152,7 +152,9 @@ hb-service install --port 8080
 
 > This feature is not available on Windows.
 
-The `hb-service update-node` command helps you update Node.js on Linux and macOS. This command checks how you previously installed Node.js to ensure you don't end up with multiple copies installed.
+The `hb-service update-node` command helps you update Node.js on Linux and macOS. 
+
+This command checks how you previously installed Node.js, and installs the new version the same way. This is to ensure you don't end up with multiple copies installed.
 
 To update to the latest LTS version of Node.js, or to the lastest minor version of your current Node.js version (whichever is greater) run:
 
