@@ -13,6 +13,7 @@ Homebridge Config UI X provides the `hb-service` command which makes it easy to 
 - [Uninstalling](#uninstalling)
 - [Multiple Instances](#multiple-instances)
 - [Homebridge UI Port](#homebridge-ui-port)
+- [Update Node.js](#update-nodejs)
 
 # Features
 
@@ -146,3 +147,26 @@ You can set the port the Homebridge UI will use during installation using the `-
 ```
 hb-service install --port 8080
 ```
+
+# Update Node.js
+
+> This feature is not available on Windows.
+
+The `hb-service update-node` command helps you update Node.js on Linux and macOS. This command checks how you previously installed Node.js to ensure you don't end up with multiple copies installed.
+
+To update to the latest LTS version of Node.js, or to the lastest minor version of your current Node.js version (whichever is greater) run:
+
+```
+sudo hb-service update-node
+```
+
+To install a specific version, you can add the version number to the command:
+
+```
+sudo hb-service update-node 12.18.1
+``` 
+
+This command will only work when Node.js is installed in one of the following locations:
+
+* `/usr/bin/node`
+* `/usr/local/bin/node`
