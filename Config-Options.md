@@ -106,6 +106,8 @@
 
 ### temp
 
+**Deprecated**
+
 * Type: string
 * Default: `undefined`
 * Description: The path to a file containing your CPUs current temperature information. This is only used as a backup if the CPU temperature cannot be determined automatically.
