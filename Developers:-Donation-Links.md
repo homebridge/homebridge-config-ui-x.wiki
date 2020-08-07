@@ -8,7 +8,7 @@ Plugin developers who have had their plugin [Verified by Homebridge](https://git
 <img src="https://user-images.githubusercontent.com/3979615/89642884-01171380-d8f8-11ea-8bd4-7d642f910b7e.png">
 </p>
 
-When clicked, a modal is displayed showing the donation options:
+When clicked, a modal is displayed showing the donation options you have defined:
 
 <p align="">
 <img src="https://user-images.githubusercontent.com/3979615/89642944-1db34b80-d8f8-11ea-83a5-8d02e05434e2.png">
