@@ -14,6 +14,14 @@ When clicked a modal is displayed showing the donation options:
 <img src="https://user-images.githubusercontent.com/3979615/89642944-1db34b80-d8f8-11ea-83a5-8d02e05434e2.png">
 </p>
 
+## Why
+
+As more users install their plugins through the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x), they are less likely to visit the projects GitHub page where the ways to support a developer would typically be displayed. Adding donation links directly in the Homebridge UI ensures users know how to support Homebridge developers.
+
+## Eligibility
+
+Your plugin must be published to the npm registry and be [Verified by Homebridge](https://github.com/homebridge/homebridge/wiki/Verified-Plugins).
+
 
 
 
