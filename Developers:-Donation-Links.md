@@ -23,7 +23,7 @@ For your plugin to display a **Donate** link, it must:
 
 ## Why
 
-As more users install their plugins through the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x), they are less likely to visit the projects GitHub page where the ways to support a developer would typically be displayed. Adding donation links directly in the Homebridge UI ensures users know how to support Homebridge developers.
+As more users install their plugins through the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x), they are less likely to visit the projects GitHub page where the ways to support a developer would typically be displayed. Adding donation links directly in the Homebridge UI ensures users know how to support Homebridge developers if they wish to do so.
 
 ## How
 
