@@ -59,8 +59,8 @@ In your plugins `package.json` add the "funding" attribute in one of the followi
 ```json
 "funding": [
   {
-    "type" : "individual",
-    "url" : "http://example.com/donate"
+    "type" : "github",
+    "url" : "https://github.com/sponsors/my-account"
   },
   {
     "type" : "patreon",
