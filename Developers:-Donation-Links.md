@@ -22,6 +22,50 @@ As more users install their plugins through the [Homebridge UI](https://github.c
 
 Your plugin must be published to the npm registry and be [Verified by Homebridge](https://github.com/homebridge/homebridge/wiki/Verified-Plugins).
 
+## How
+
+The donation links use the existing, optional, `package.json` [funding](https://docs.npmjs.com/configuring-npm/package-json.html#funding) attribute.
+
+In your plugins `package.json` add the "funding" attribute in one of the following ways (`"type"` can be anything):
+
+#### Single donation option:
+
+```json
+"funding": {
+  "type" : "github",
+  "url" : "https://github.com/sponsors/my-account"
+}
+```
+
+```json
+"funding": {
+  "type" : "paypal",
+  "url" : "https://paypal.me/my-account"
+}
+```
+
+```json
+"funding": {
+  "type" : "patreon",
+  "url" : "https://www.patreon.com/my-account"
+}
+```
+
+#### Multiple donation options:
+
+```json
+"funding": [
+  {
+    "type" : "individual",
+    "url" : "http://example.com/donate"
+  },
+  "http://example.com/donateAlso",
+  {
+    "type" : "patreon",
+    "url" : "https://www.patreon.com/my-account"
+  }
+]
+```
 
 
 
