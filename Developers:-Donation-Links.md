@@ -62,7 +62,6 @@ In your plugins `package.json` add the "funding" attribute in one of the followi
     "type" : "individual",
     "url" : "http://example.com/donate"
   },
-  "http://example.com/donateAlso",
   {
     "type" : "patreon",
     "url" : "https://www.patreon.com/my-account"
