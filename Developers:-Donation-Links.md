@@ -69,5 +69,16 @@ In your plugins `package.json` add the "funding" attribute in one of the followi
 ]
 ```
 
+## Platform Icons
+
+Platform icons are determined by the funding `type` attribute.
+
+* PayPal - `paypal`
+* GitHub Sponsors - `github`
+* Patreon - `patreon`
+* Ko-Fi - `kofi` or `ko-fi`
+
+All other platform types will display a generic link icon.
+
 
 
