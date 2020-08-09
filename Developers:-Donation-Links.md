@@ -1,7 +1,3 @@
-## This feature is not yet released.
-
----
-
 Plugin developers who have had their plugin [Verified by Homebridge](https://github.com/homebridge/homebridge/wiki/Verified-Plugins) can display a **Donate** button next to their plugin when displayed in the Homebridge UI:
 
 <p align="">
