@@ -71,7 +71,7 @@ In your plugins `package.json` add the "funding" attribute in one of the followi
 
 ## Platform Icons
 
-Platform icons are determined by the funding `type` attribute.
+Platform icons are determined by the funding `type` attribute. 
 
 * PayPal - `paypal`
 * GitHub Sponsors - `github`
