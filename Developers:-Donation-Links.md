@@ -78,7 +78,7 @@ Platform icons are determined by the funding `type` attribute.
 * Patreon - `patreon`
 * Ko-Fi - `kofi` or `ko-fi`
 
-All other platform types will display a generic link icon.
+All other types will display a generic link icon.
 
 
 
