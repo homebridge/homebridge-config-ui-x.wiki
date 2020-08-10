@@ -23,6 +23,7 @@ In addition to the features Homebridge Config UI X provides to all users, those 
 :heavy_check_mark: &nbsp; Automatic restart if Homebridge crashes<br/>
 :heavy_check_mark: &nbsp; The UI remains online even if Homebridge is crashing due to a config error<br/>
 :heavy_check_mark: &nbsp; Persistent logs with automatic log rotation<br/>
+:heavy_check_mark: &nbsp; The ability to download and truncate the log file from the UI<br/>
 :heavy_check_mark: &nbsp; Automated creation of default `config.json` and storage folders<br/>
 :heavy_check_mark: &nbsp; Syntax validation and repair of the Homebridge `config.json` on start<br/>
 :heavy_check_mark: &nbsp; The ability to clear the Homebridge accessory cache from the UI<br/>
