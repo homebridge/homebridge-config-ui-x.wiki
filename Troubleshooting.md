@@ -1,7 +1,9 @@
 ## NPM Registry Issues
 
-#### Failed to check registry.npmjs.org for updates
-#### Failed to search the npm registry
+Error messages include:
+
+* Failed to check registry.npmjs.org for updates
+* Failed to search the npm registry
 
 This is not an issue with Homebridge Config UI X in most cases. Look for the key words in the error to troubleshoot the issue:
 
