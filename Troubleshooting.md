@@ -15,5 +15,9 @@ Look for these keywords in the error message to help troubleshoot the issue:
 
 ## Multiple Instances Of Homebridge Found Installed
 
+This message will be displayed when the UI has found multiple copies of Homebridge installed in different locations. This is usually caused by multiple versions of Node.js installed using different methods.
 
+See the following guides to fix your setup:
 
+* [How To Fix Node.js Install Issues On Linux](https://github.com/homebridge/homebridge/wiki/How-To-Fix-Node.js-Install-Issues-On-Linux)
+* [How To Fix Node.js Install Issues On macOS](https://github.com/homebridge/homebridge/wiki/How-To-Fix-Node.js-Install-Issues-On-macOS)
