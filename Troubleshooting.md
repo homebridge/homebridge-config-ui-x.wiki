@@ -2,8 +2,8 @@
 
 Error messages include:
 
-* Failed to check registry.npmjs.org for updates
-* Failed to search the npm registry
+* Failed to check registry.npmjs.org for updates ...
+* Failed to search the npm registry ...
 
 This is not an issue with Homebridge Config UI X in most cases. 
 
