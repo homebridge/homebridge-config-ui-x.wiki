@@ -21,3 +21,11 @@ See the following guides to fix your setup:
 
 * [How To Fix Node.js Install Issues On Linux](https://github.com/homebridge/homebridge/wiki/How-To-Fix-Node.js-Install-Issues-On-Linux)
 * [How To Fix Node.js Install Issues On macOS](https://github.com/homebridge/homebridge/wiki/How-To-Fix-Node.js-Install-Issues-On-macOS)
+
+## Unable To Find Homebridge Installation
+
+This message is displayed when the UI cannot find the Homebridge package. Try installing it:
+
+```
+sudo npm install -g --unsafe-perm homebridge
+```
