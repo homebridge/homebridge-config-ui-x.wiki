@@ -13,5 +13,7 @@ Look for these keywords in the error message to help troubleshoot the issue:
 * `ETIMEDOUT` - the request took to long, the npm registry may be down, slow, or you may have internet issues, check https://status.npmjs.org/.
 * `Request failed with status code 503` - the npm registry is down, check https://status.npmjs.org/.
 
+## Multiple Instances Of Homebridge Found Installed
+
 
 
