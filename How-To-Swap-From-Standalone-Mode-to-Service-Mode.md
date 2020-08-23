@@ -59,3 +59,7 @@ That's it. You should be back up and running in "Service Mode". The `hb-service`
 ```
 sudo hb-service install --user homebridge --port 8081 --service-name homebridge-two -U /var/lib/homebridge-two 
 ```
+
+## Docker
+
+If you are running in Docker, you can migrate to "Service Mode" by pulling down the latest version of the [oznu/homebridge](https://github.com/oznu/docker-homebridge) Docker image.
