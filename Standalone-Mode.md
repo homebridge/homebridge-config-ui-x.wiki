@@ -10,6 +10,10 @@ Full step-by-step setup guides for how to setup [`hb-service`](https://github.co
 
 For information on setting up multiple instances of Homebridge on the same machine, see the [Multiple Instances](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-UI-on-macOS#multiple-instances) section of the [`hb-service`](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command) documentation.
 
+## How To Swap From Standalone Mode to Service Mode
+
+See [[How To Swap From Standalone Mode to Service Mode]]
+
 ---
 
 [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) has the ability to run in **Standalone Mode**. When this mode is enabled the UI will run as a separate service to Homebridge. The main advantage of this is, should Homebridge be crashing due to a bad config or some other reason, you will still be able to access the UI to view the logs or restore a config backup.
