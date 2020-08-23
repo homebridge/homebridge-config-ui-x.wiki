@@ -12,7 +12,7 @@ For information on setting up multiple instances of Homebridge on the same machi
 
 ## How To Swap From Standalone Mode to Service Mode
 
-See [[How To Swap From Standalone Mode to Service Mode]]
+See [[How To Swap From Standalone Mode to Service Mode]].
 
 ---
 
