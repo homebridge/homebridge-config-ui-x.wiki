@@ -10,7 +10,7 @@ Full step-by-step setup guides for how to setup [`hb-service`](https://github.co
 
 For information on setting up multiple instances of Homebridge on the same machine, see the [Multiple Instances](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-UI-on-macOS#multiple-instances) section of the [`hb-service`](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command) documentation.
 
-## How To Swap From Standalone Mode to Service Mode
+## How To Swap From Standalone Mode to hb-service
 
 See [[How To Swap From Standalone Mode to Service Mode]].
 
