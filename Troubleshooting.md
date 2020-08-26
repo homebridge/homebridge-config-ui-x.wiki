@@ -22,6 +22,13 @@ See the following guides to fix your setup:
 * [How To Fix Node.js Install Issues On Linux](https://github.com/homebridge/homebridge/wiki/How-To-Fix-Node.js-Install-Issues-On-Linux)
 * [How To Fix Node.js Install Issues On macOS](https://github.com/homebridge/homebridge/wiki/How-To-Fix-Node.js-Install-Issues-On-macOS)
 
+If you're running on Docker, run this command inside the container:
+
+```
+npm uninstall homebridge
+rm -rf /homebridge/node_modules/homebridge
+```
+
 ## Unable To Find Homebridge Installation
 
 This message is displayed when the UI cannot find the Homebridge package. Try installing it:
