@@ -1,3 +1,5 @@
+[comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
+
 This guide provides step-by-step instructions to show you how to install Homebridge on Windows 10 as a service so it will automatically start on boot.
 
 - [Prerequisites](#prerequisites)
@@ -6,7 +8,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
   * [Step 2: Install Homebridge](#step-2-install-homebridge)
   * [Step 3: Setup Homebridge as a Service](#step-3-setup-homebridge-as-a-service)
 - [Manage and Configure Homebridge](#manage-and-configure-homebridge)
-  * [With the Homebridge Config UI X plugin](#with-the-homebridge-config-ui-x-plugin)
+  * [With the Homebridge UI](#with-the-homebridge-ui)
   * [Using the command line](#using-the-command-line)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
 - [Multiple Instances](#multiple-instances)
@@ -24,7 +26,7 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Download the LTS version of Node.js (v12.19.0) from https://nodejs.org/en/download/ and run the installer with all the default options selected.
+Download the LTS version of Node.js (v12.19.0) from https://nodejs.org/ and run the installer with all the default options selected.
 
 Open a new **Node.js Command Prompt** window as administrator, then check that Node.js and NPM have installed correctly by running the following commands:
 
@@ -40,7 +42,7 @@ npm -v
 
 ## Step 2: Install Homebridge
 
-From the administrator Node.js command prompt, run the following command to install Homebridge and [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x):
+From the administrator Node.js command prompt, run the following command to install Homebridge and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x):
 
 ```
 npm install -g --unsafe-perm homebridge homebridge-config-ui-x
@@ -48,7 +50,7 @@ npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 
 ## Step 3: Setup Homebridge as a Service
 
-To install Homebridge as a service we use the `hb-service` command provided by the [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) plugin:
+To install Homebridge as a service we use the `hb-service` command provided by the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) plugin:
 
 ```
 hb-service install
@@ -60,13 +62,13 @@ If you see a Windows Firewall warning, make sure you grant Node.js permissions t
 
 # Manage and Configure Homebridge
 
-## With the Homebridge Config UI X plugin
+## With the Homebridge UI
 
-The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) will allow you to install, remove and update plugins, and modify the Homebridge `config.json`.
-
-To access the UI go to `http://localhost:8581` in your browser.
+To access the Homebridge UI go to `http://localhost:8581` in your browser.
 
 The default username is **admin** with password **admin**.
+
+The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) will allow you to install, remove and update plugins, and modify the Homebridge `config.json`.
 
 <p align="center">
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
