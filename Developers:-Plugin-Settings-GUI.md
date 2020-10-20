@@ -14,6 +14,7 @@ Plugin authors can publish a `config.schema.json` which defines the config their
   * [Number Range](#number-range)
   * [Pattern](#pattern)
   * [Format](#format)
+- [Conditional Display](#conditional-display)
 - [Header and Footer Display](#header-and-footer-display)
 - [Simple Example](#simple-example)
 - [Complex Example](#complex-example)
@@ -344,6 +345,52 @@ Example:
         "type": "string",
         "required": true,
         "format": "hostname"
+      }
+    }
+  }
+}
+```
+
+## Conditional Display
+
+You can set rules for when a field should be displayed or hidden. For example, you might only show some fields, based on the value of another.
+
+```json
+"condition": {
+  "functionBody": "return model.blah === 'foo';"
+}
+```
+
+`functionBody` is called with `model` and `arrayIndicies` as arguments and should return a `boolean` value.
+
+* `model` - the current object representation of the current plugin config.
+* `arrayIndicies` - if the condition is being called inside an array, this is the array index of the current item.
+
+Full Example:
+
+```json
+{
+  "pluginAlias": "BelkinWeMo",
+  "pluginType": "platform",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Name",
+        "type": "string",
+        "default": "WeMo Platform",
+        "required": true
+      },
+      "showOption": {
+        "title": "Should Show Other Option",
+        "type": "boolean"
+      },
+      "thatOtherOption": {
+        "title": "This option is hidden unless `showOption` is true",
+        "type": "string",
+        "condition": {
+            "functionBody": "return model.showOption === true;"
+        }
       }
     }
   }
