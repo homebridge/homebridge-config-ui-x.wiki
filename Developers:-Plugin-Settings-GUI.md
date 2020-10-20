@@ -565,6 +565,7 @@ Examples of advanced implementations:
 * [homebridge-ring](https://github.com/dgreif/ring/tree/master/homebridge) - supports exchanging Ring credentials  for a `refreshToken` directly from the user interface (with 2FA support).
 * [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home) - supports an OAUTH2 workflow to retrieve a token.
 * [homebridge-gsh](https://github.com/oznu/homebridge-gsh) - supports an OAUTH2 workflow to get an access token.
+* [homebridge-nest-cam](https://github.com/Brandawg93/homebridge-nest-cam) - supports generating access credentials via puppeteer.
 
 ## Plugins Using This
 
@@ -618,6 +619,7 @@ These are examples of plugins that currently implement the Plugin Settings GUI u
 * [homebridge-mysmartblinds-bridge](https://github.com/apexad/homebridge-mysmartblinds-bridge/blob/master/config.schema.json)
 * [homebridge-neato](https://github.com/naofireblade/homebridge-neato/blob/master/config.schema.json)
 * [homebridge-nest](https://github.com/chrisjshull/homebridge-nest/blob/master/config.schema.json)
+* [homebridge-nest-cam](https://github.com/Brandawg93/homebridge-nest-cam/blob/master/config.schema.json)
 * [homebridge-onkyo](https://github.com/ToddGreenfield/homebridge-onkyo/blob/master/config.schema.json)
 * [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv/blob/master/config.schema.json)
 * [homebridge-otgw](https://github.com/ebaauw/homebridge-otgw/blob/master/config.schema.json)
