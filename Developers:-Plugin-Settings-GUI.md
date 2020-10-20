@@ -361,10 +361,10 @@ You can set rules for when a field should be displayed or hidden. For example, y
 }
 ```
 
-`functionBody` is called with `model` and `arrayIndicies` as arguments and should return a `boolean` value.
+`functionBody` is called with `model` and `arrayIndices` as arguments and should return a `boolean` value.
 
 * `model` - the current object representation of the current plugin config.
-* `arrayIndicies` - if the condition is being called inside an array, this is the array index of the current item.
+* `arrayIndices` - if the condition is being called inside an array, this is the array index of the current item.
 
 Full Example:
 
