@@ -386,7 +386,7 @@ This example shows the simplest `config.schema.json` example.
 
 ## Complex Example
 
-This example shows the config schema for [KhaosT/homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg). The user interface will allow users to add to the array of cameras.
+This example shows the config schema for [Sunoo/homebridge-camera-ffmpeg](https://github.com/Sunoo/homebridge-camera-ffmpeg). The user interface will allow users to add to the array of cameras.
 
 ```json
 {
