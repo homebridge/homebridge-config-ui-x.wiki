@@ -80,6 +80,12 @@
 * Default: `undefined`
 * Description: The command that will be executed when the restart command is sent from the UI. If no command is defined the current process will be terminated instead.
 
+### scheduledBackupPath
+
+* Type: string
+* Default: `./backups/instance-backups/`
+* Description: The full path to an existing directory where the automated daily backup archives should be saved. The service account Homebridge is running as MUST have read / write access to this directory.
+
 ### sessionTimeout
 
 * Type: integer
