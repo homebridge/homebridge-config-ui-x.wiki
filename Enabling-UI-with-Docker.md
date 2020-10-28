@@ -28,6 +28,7 @@ services:
       - PUID=1000
       - HOMEBRIDGE_CONFIG_UI=1
       - HOMEBRIDGE_CONFIG_UI_PORT=8080
+      - TZ="Australia/Sydney"
 ```
 
 
