@@ -1,3 +1,5 @@
+These can be set in `config.json` under the `config` platform.
+
 ### auth
 
 * Type: string
