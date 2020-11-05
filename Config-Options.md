@@ -82,6 +82,12 @@ These can be set in `config.json` under the `config` platform.
 * Default: `undefined`
 * Description: The command that will be executed when the restart command is sent from the UI. If no command is defined the current process will be terminated instead.
 
+### scheduledBackupDisable
+
+* Type: boolean
+* Default: undefined
+* Description: Set too `true` to disable the daily scheduled backups.
+
 ### scheduledBackupPath
 
 * Type: string
