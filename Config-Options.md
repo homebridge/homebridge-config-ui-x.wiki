@@ -85,7 +85,7 @@ These can be set in `config.json` under the `config` platform.
 ### scheduledBackupDisable
 
 * Type: boolean
-* Default: undefined
+* Default: `undefined`
 * Description: Set too `true` to disable the daily scheduled backups.
 
 ### scheduledBackupPath
