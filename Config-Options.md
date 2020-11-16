@@ -13,6 +13,12 @@ These can be set in `config.json` under the `config` platform.
 * Default: `false`
 * Description: Enable debug logging
 
+### disableServerMetricsMonitoring
+
+* Type: boolean
+* Default: `false`
+* Description: When enabled, the Homebridge UI will not collect or report cpu / memory stats
+
 ### homebridgePackagePath
 
 * Type: string
