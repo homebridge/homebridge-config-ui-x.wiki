@@ -15,7 +15,7 @@ Look for these keywords in the error message to help troubleshoot the issue:
 
 ## Eero Routers
 
-If you are using an Eero brand router, see [How To Fix Eero Router Internet and DNS Connectivity Issues](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Fix-Eero-Router-Internet-and-DNS-Connectivity-Issues)
+If you are using an Eero brand router, see [How To Fix Eero Router Internet and DNS Connectivity Issues](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Fix-Eero-Router-Internet-and-DNS-Connectivity-Issues).
 
 ## Multiple Instances Of Homebridge Found Installed
 
