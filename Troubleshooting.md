@@ -13,6 +13,10 @@ Look for these keywords in the error message to help troubleshoot the issue:
 * `ETIMEDOUT` or `Timeout` - the request took to long, the npm registry may be down, slow, or you may have internet issues, check https://status.npmjs.org/.
 * `Request failed with status code 503` - the npm registry is down, check https://status.npmjs.org/.
 
+## Eero Routers
+
+If you are using an Eero brand router, see [How To Fix Eero Router Internet and DNS Connectivity Issues](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Fix-Eero-Router-Internet-and-DNS-Connectivity-Issues)
+
 ## Multiple Instances Of Homebridge Found Installed
 
 This message will be displayed when the UI has found multiple copies of Homebridge installed in different locations. This is usually caused by multiple versions of Node.js installed using different methods.
