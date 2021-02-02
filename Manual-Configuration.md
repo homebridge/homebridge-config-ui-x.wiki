@@ -65,7 +65,7 @@ Not all accessory types are supported. See [this issue](https://github.com/oznu/
 
 *Homebridge Config UI X* allows you to view the homebridge process logs in the browser. These logs can be loaded from a file or from a command.
 
-Adjusting the log view config does nothing when running `hb-service`, the log view is automatically configured for you.
+Adjusting the log viewer config does nothing when running with `hb-service` as the log view is automatically configured for you.
 
 ### Logs From File
 
