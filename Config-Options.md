@@ -41,7 +41,7 @@ These can be set in `config.json` under the `config` platform.
 
 * Type: object
 * Default: `undefined`
-* Description: See [log viewer configuration](https://github.com/oznu/homebridge-config-ui-x#log-viewer-configuration).
+* Description: See [log viewer configuration](https://github.com/oznu/homebridge-config-ui-x#log-viewer-configuration). This option does nothing when running `hb-service`.
 
 ### loginWallpaper
 
@@ -86,7 +86,7 @@ These can be set in `config.json` under the `config` platform.
 
 * Type: string
 * Default: `undefined`
-* Description: The command that will be executed when the restart command is sent from the UI. If no command is defined the current process will be terminated instead.
+* Description: The command that will be executed when the restart command is sent from the UI. If no command is defined the current process will be terminated instead. This option does nothing when running `hb-service`.
 
 ### scheduledBackupDisable
 
