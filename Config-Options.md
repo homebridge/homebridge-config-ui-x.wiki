@@ -41,7 +41,7 @@ These can be set in `config.json` under the `config` platform.
 
 * Type: object
 * Default: `undefined`
-* Description: See [log viewer configuration](https://github.com/oznu/homebridge-config-ui-x#log-viewer-configuration). This option does nothing when running `hb-service`.
+* Description: See [log viewer configuration](https://github.com/oznu/homebridge-config-ui-x/wiki/Manual-Configuration#log-viewer-configuration). This option does nothing when running `hb-service`.
 
 ### loginWallpaper
 
@@ -122,7 +122,7 @@ These can be set in `config.json` under the `config` platform.
 
 * Type: boolean
 * Default: `false`
-* Description: Tells the UI to use `sudo` for certain command such as retrieving logs, or installing plugins. See [sudo](https://github.com/oznu/homebridge-config-ui-x#sudo-mode) for more information.
+* Description: Tells the UI to use `sudo` for certain command such as retrieving logs, or installing plugins. See [sudo](https://github.com/oznu/homebridge-config-ui-x/wiki/Manual-Configuration#sudo-mode) for more information.
 
 ### temp
 
