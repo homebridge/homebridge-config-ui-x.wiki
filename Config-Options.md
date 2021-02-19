@@ -110,7 +110,7 @@ These can be set in `config.json` under the `config` platform.
 
 * Type: object
 * Default: `undefined`
-* Description: See [enabling ssl](https://github.com/oznu/homebridge-config-ui-x#enabling-ssl).
+* Description: See [enabling ssl](https://github.com/oznu/homebridge-config-ui-x/wiki/Manual-Configuration#enabling-ssl).
 
 ### standalone
 
