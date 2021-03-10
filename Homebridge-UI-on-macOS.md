@@ -93,7 +93,7 @@ sudo npm uninstall -g homebridge homebridge-config-ui-x
 
 # Multiple Instances
 
-**:bulb: Homebridge now supports [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) which are a better, easier to manage alternative to running multiple instances.**
+**:bulb: Homebridge now supports [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) which are an easier to manage alternative to running multiple instances.**
 
 Some users like to run multiple instances of Homebridge.
 
