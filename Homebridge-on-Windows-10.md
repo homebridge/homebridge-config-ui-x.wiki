@@ -27,11 +27,11 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) install on your system to run. Download the LTS version of Node.js (**v14.15.5**) and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) install on your system to run. Download the LTS version of Node.js (**v14.16.0**) and run the installer with all the default options selected:
 
 <span align="center">
 
-#### [Node.js v14.15.5 64-bit](https://nodejs.org/dist/v14.15.5/node-v14.15.5-x64.msi) - [Node.js v14.15.5 32-bit](https://nodejs.org/dist/v14.15.5/node-v14.15.5-x86.msi)
+#### [Node.js v14.16.0 64-bit](https://nodejs.org/dist/v14.16.0/node-v14.16.0-x64.msi) - [Node.js v14.16.0 32-bit](https://nodejs.org/dist/v14.16.0/node-v14.16.0-x86.msi)
 
 </span>
 
@@ -119,6 +119,8 @@ npm uninstall -g homebridge homebridge-config-ui-x
 You can optionally delete all Homebridge data stored in `$HOME\.homebridge` and uninstall Node.js.
 
 # Multiple Instances
+
+**:bulb: Homebridge now supports [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) which are an easier to manage alternative to running multiple instances.**
 
 Some users like to run multiple instances of Homebridge.
 

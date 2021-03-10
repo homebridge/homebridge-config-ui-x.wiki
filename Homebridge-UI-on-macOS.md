@@ -25,11 +25,11 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v14.15.5**) and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v14.16.0**) and run the installer with all the default options selected:
 
 <span align="center">
 
-#### [Download Node.js v14.15.5 x64 macOS Installer](https://nodejs.org/dist/v14.15.5/node-v14.15.5.pkg)
+#### [Download Node.js v14.16.0 x64 macOS Installer](https://nodejs.org/dist/v14.16.0/node-v14.16.0.pkg)
 
 </span>
 
@@ -92,6 +92,8 @@ sudo npm uninstall -g homebridge homebridge-config-ui-x
 ```
 
 # Multiple Instances
+
+**:bulb: Homebridge now supports [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) which are a better, easier to manage alternative to running multiple instances.**
 
 Some users like to run multiple instances of Homebridge.
 
