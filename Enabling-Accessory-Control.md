@@ -10,6 +10,10 @@ Add the `-I` flag:
 homebridge -I
 ```
 
+### UI
+
+You can toggle the `-I` flag in the Homebridge Config UI X interface at http://homebridge.local/settings
+
 ### Systemd
 
 If you have configured Homebridge to start using `systemd` by following [the guide on the offical wiki](https://github.com/nfarina/homebridge/wiki/Running-Homebridge-on-a-Raspberry-Pi#running-homebridge-on-bootup) then you can enable insecure mode by adding `-I` to the `HOMEBRIDGE_OPTS` variable in your `/etc/default/homebridge` file.
