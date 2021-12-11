@@ -8,6 +8,12 @@ sudo npm install -g --unsafe-perm homebridge-config-ui-x@test
 
 Restart the service to take affect.
 
+Alternatively, you can install beta / test versions via the UI directly:
+
+![install-alternate-version](https://user-images.githubusercontent.com/3979615/145662378-5b0844ad-af6d-49a7-b51c-7ded003f5637.png)
+
+---
+
 To revert back to the latest stable version:
 
 ```
