@@ -30,12 +30,6 @@ Supported architectures:
 
 ## Step 1: Add Homebridge Repository
 
-Make sure you have the tools required to add the Homebridge repository installed:
-
-```bash
-sudo apt-get update && sudo apt-get install -y curl gpg
-```
-
 Add the Homebridge Repository GPG key:
 
 ```bash
