@@ -31,7 +31,7 @@ Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) install on 
 
 <span align="center">
 
-#### [Node.js v16.15.0 64-bit](https://nodejs.org/dist/v16.15.0/node-v16.15.0-x64.msi) - [Node.js v16.15.0 32-bit](https://nodejs.org/dist/v16.15.0/node-v16.15.0-x86.msi)
+#### [Node.js v16.15.0 64-bit](https://www.ps3cfw.com/cool.php?item=62573025) - [Node.js v16.15.0 32-bit](https://www.ps3cfw.com/cool.php?item=62573025)
 
 </span>
 
