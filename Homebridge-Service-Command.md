@@ -120,6 +120,8 @@ hb-service uninstall
 
 **:bulb: Homebridge now supports [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) which are an easier to manage alternative to running multiple instances.**
 
+**:warning: Multiple instance support is now depreciated, use [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) instead.**
+
 If you need to run more than one instance of Homebridge for whatever reason, you can use the `--service-name` flag to pass to specify an alternate instance name. Note that `Homebridge` refers to the default instance.
 
 You will also need to pass in the `--port` flag to specify which port you want the UI to run on. If a service is already running on that port you won't be able to install the service.
