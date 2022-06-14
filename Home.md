@@ -34,7 +34,6 @@ The best way to add SSL/TLS to the Homebridge Config UI X interface is by using 
 A full list of all the available config options for Homebridge Config UI X can be found here:
 
 * [[Homebridge Config UI X Config Options|Config Options]]
-* [[Homebridge Config UI X Themes|Themes]]
 
 # Plugin Developers
 
