@@ -12,7 +12,7 @@ homebridge -I
 
 ### Homebridge UI
 
-You can toggle the `-I` flag in the Homebridge UI interface at http://homebridge.local/settings
+You can toggle "Insecure Mode" in the Homebridge UI interface at http://homebridge.local/settings
 
 ### pm2
 
