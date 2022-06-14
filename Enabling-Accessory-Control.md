@@ -4,7 +4,7 @@
 
 ### Homebridge UI
 
-In most cases, you can toggle "Insecure Mode" via the Homebridge UI interface at http://homebridge.local/settings. If the option is not available, see below for more options.
+In most cases, you can toggle "Insecure Mode" via the Homebridge UI interface, upper top right drop down menu -> Homebridge Settings. If the option is not available, see below for more options.
 
 ### Command Line
 
