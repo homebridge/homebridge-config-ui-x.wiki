@@ -51,7 +51,7 @@ The command to setup a service is basically the same on each platform.
 
 ### Linux:
 
-💡 [Ubuntu / Debian / Raspberry Pi OS (or similar) see this guide](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux)
+💡 [Ubuntu / Debian / Raspberry Pi OS (or similar) users should follow this guide](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux)
 
 On Linux you need to use `sudo` and pass the `--user` attribute to specify which use the service should be installed as. If the user does not exist it will be created.
 
