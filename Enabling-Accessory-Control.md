@@ -12,31 +12,7 @@ homebridge -I
 
 ### UI
 
-You can toggle the `-I` flag in the Homebridge Config UI X interface at http://homebridge.local/settings
-
-### Systemd
-
-If you have configured Homebridge to start using `systemd` by following [the guide on the offical wiki](https://github.com/nfarina/homebridge/wiki/Running-Homebridge-on-a-Raspberry-Pi#running-homebridge-on-bootup) then you can enable insecure mode by adding `-I` to the `HOMEBRIDGE_OPTS` variable in your `/etc/default/homebridge` file.
-
-Example:
-
-```
-# Defaults / Configuration options for homebridge
-# The following settings tells homebridge where to find the config.json file and where to persist the data (i.e. pairing and others)
-HOMEBRIDGE_OPTS=-U /var/lib/homebridge -I
-
-# If you uncomment the following line, homebridge will log more 
-# You can display this via systemd's journalctl: journalctl -f -u homebridge
-# DEBUG=*
-```
-
-### Docker
-
-If running this plugin in the [oznu/homebridge](https://github.com/oznu/docker-homebridge) Docker image you can enable insecure mode from the user interface provided by this plugin. 
-
-Click the Docker logo on the menu bar -> Settings.
-
-![Homebridge Config UI X Docker Settings](https://raw.githubusercontent.com/oznu/homebridge-config-ui-x/master/screenshots/homebridge-config-ui-x-docker-settings.png)
+You can toggle the `-I` flag in the Homebridge UI interface at http://homebridge.local/settings
 
 ### pm2
 
