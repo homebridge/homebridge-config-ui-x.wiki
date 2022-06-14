@@ -10,7 +10,7 @@ Add the `-I` flag:
 homebridge -I
 ```
 
-### UI
+### Homebridge UI
 
 You can toggle the `-I` flag in the Homebridge UI interface at http://homebridge.local/settings
 
