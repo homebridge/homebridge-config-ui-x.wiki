@@ -6,7 +6,6 @@
 - [[Enabling Accessory Control]]
 - [[Enabling UI with Docker]]
 - [[Homebridge Service Command]]
-- [[Homebridge UI on macOS]]
 - [[Manual Configuration]]
 - [[Reverse Proxy: Apache]]
 - [[Reverse Proxy: Nginx and SSL]]
