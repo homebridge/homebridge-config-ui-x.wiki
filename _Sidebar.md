@@ -1,6 +1,10 @@
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
 
+### Wiki Home
 - [[Home]]
+- [Homebridge Wiki Home](https://github.com/homebridge/homebridge/wiki)
+
+### Help & How To
 - [[API Reference]]
 - [[Config Options]]
 - [[Enabling Accessory Control]]
