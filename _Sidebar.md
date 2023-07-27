@@ -5,7 +5,6 @@
 - [[Config Options]]
 - [[Enabling Accessory Control]]
 - [[Enabling UI with Docker]]
-- [[Homebridge & Systemd (Raspbian, Ubuntu, Debian)]]
 - [[Homebridge on Windows 10]]
 - [[Homebridge Service Command]]
 - [[Homebridge UI on macOS]]
