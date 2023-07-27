@@ -1,8 +1,8 @@
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
 
-### Wiki Home
-- [[Home]]
-- [Homebridge Wiki Home](https://github.com/homebridge/homebridge/wiki)
+### Wiki Lists
+- [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki)
+- [Homebridge UI Wiki](https://github.com/homebridge/homebridge-config-ui-x/wiki)
 
 ### Help & How To
 - [[API Reference]]
