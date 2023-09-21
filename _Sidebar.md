@@ -8,7 +8,7 @@
 - [API Reference](https://github.com/homebridge/homebridge-config-ui-x/wiki/API-Reference)
 - [Config Options](https://github.com/homebridge/homebridge-config-ui-x/wiki/Config-Options)
 - [Enabling Accessory Control](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-Accessory-Control)
-- [Enabling UI with Docker](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-Accessory-Control)
+- [Enabling UI with Docker](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-UI-with-Docker)
 - [Homebridge Service Command](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command)
 - [Manual Configuration](https://github.com/homebridge/homebridge-config-ui-x/wiki/Manual-Configuration)
 - [Reverse Proxy: Apache](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy%3A-Apache)
