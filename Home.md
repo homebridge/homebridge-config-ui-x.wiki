@@ -2,7 +2,7 @@
     <img src="https://user-images.githubusercontent.com/3979615/78016493-9b89a800-7396-11ea-9442-414ad9ffcdf2.png" width="250">
 </p>
 
-# Homebridge Setup Instructions
+# Installation
 
 <img align="left" src="https://user-images.githubusercontent.com/3979615/59594350-07b45b80-9137-11e9-85fd-e75093ba91a4.png" alt="raspbian" height="75" width="75"/>
 
@@ -17,7 +17,7 @@
 ### Linux
 
 [Debian or Ubuntu Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux) |
-[Red Hat, CentOS or Fedora Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Red-Hat%2C-CentOS-or-Fedora-Linux) | [Arch / Manjaro Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux) <br>
+[Red Hat, CentOS or Fedora Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Red-Hat%2C-CentOS-or-Fedora-Linux) | [Arch / Manjaro Linux|Install Homebridge on Arch Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux) <br>
 
 
 ---
@@ -52,31 +52,57 @@
 
 [Install Homebridge on Synology DSM 7](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Synology-DSM)
 
+
 ---
 
-# Homebridge Service Helper
+### Homebridge Help
+* [Basic Troubleshooting](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting)
+* [Manage Node Version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js)
+* [HomeKit Glossary of Terms](https://github.com/homebridge/homebridge/wiki/HomeKit-Glossary-of-Terms)
+* [Connect To HomeKit](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit)
+* [Config File](https://github.com/homebridge/homebridge/wiki/Homebridge-Config-JSON-Explained)
+* [mDNS Options](https://github.com/homebridge/homebridge/wiki/mDNS-Options)
+* [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges)
+* [Remote Access](https://github.com/homebridge/homebridge/wiki/Remote-Access)
+* [Backup and Restore](https://github.com/homebridge/homebridge/wiki/Backup-and-Restore)
+* [FFmpeg for Homebridge](https://github.com/homebridge/ffmpeg-for-homebridge#readme)
+* [iOS Homemanager App](https://github.com/homebridge/homebridge/wiki/iOS-App)
+* [Useful Links](https://github.com/homebridge/homebridge/wiki/Useful-Links)
 
-Homebridge Config UI X provides a command called `hb-service` which makes it easy to set up Homebridge as a service on Linux/Raspbian, macOS and Windows 10.
+### Homebridge UI Help
+- [API Reference](https://github.com/homebridge/homebridge-config-ui-x/wiki/API-Reference)
+- [Config Options](https://github.com/homebridge/homebridge-config-ui-x/wiki/Config-Options)
+- [Enabling Accessory Control](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-Accessory-Control)
+- [Enabling UI with Docker](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-UI-with-Docker)
+- [Homebridge Service Command](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command)
+- [Manual Configuration](https://github.com/homebridge/homebridge-config-ui-x/wiki/Manual-Configuration)
+- [Reverse Proxy: Apache](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy%3A-Apache)
+- [Reverse Proxy: Nginx and SSL](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy%3A-Nginx-and-SSL)
+- [Standalone Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/Standalone-Mode)
+- [Swap From Standalone To Service Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Swap-From-Standalone-Mode-to-Service-Mode)
+- [Test Upcoming Changes](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Test-Upcoming-Changes)
+- [Troubleshooting](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting)
 
-Documentation for the `hb-service` command can be found here:
+### Versioning
+* [Change Homebridge Version](https://github.com/homebridge/homebridge/wiki/How-To-Change-Homebridge-Version)
+* [Change Homebridge UI Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Test-Upcoming-Changes)
+* [Change Plugin Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
 
-*  [[Homebridge Service Command]]
+### Plugins
+* [Verified Plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+* [Bluetooth Plugins](https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins)
 
-# Reverse Proxy / SSL Setup
-
-The best way to add SSL/TLS to the Homebridge Config UI X interface is by using Nginx (preferred) or Apache as a reverse proxy.
-
-* [[Nginx Reverse Proxy config for Homebridge Config UI X|Reverse Proxy: Nginx and SSL]]
-* [[Apache Reverse Proxy config for Homebridge Config UI X|Reverse Proxy: Apache]]
-
-# Config Options
-
-A full list of all the available config options for Homebridge Config UI X can be found here:
-
-* [[Homebridge Config UI X Config Options|Config Options]]
-
-# Plugin Developers
-
-Any Homebridge plugin developer can add support for the Plugin Settings GUI by adding a schema file to their project. Full documentation for the Homebridge Plugins Settings GUI schema can be found here:
-
-* [Homebridge Plugin Settings GUI Documentation](https://developers.homebridge.io/#/config-schema)
+### Plugin Development
+* [Developer Docs](https://developers.homebridge.io)
+* API Reference
+  * [API: Homebridge](https://developers.homebridge.io/#/api/reference)
+  * [API: HAP-NodeJS](https://developers.homebridge.io/HAP-NodeJS/index.html)
+* Plugin Templates
+  * [Template: Generic Plugin](https://github.com/homebridge/homebridge-plugin-template)
+  * [Template: Camera Plugin](https://github.com/homebridge/homebridge-plugin-camera-template)
+* Other Links (Internal)
+  * [Plugin Settings GUI](https://developers.homebridge.io/#/config-schema)
+  * [Donation Links](https://github.com/homebridge/homebridge/wiki/Donation-Links)
+  * [Characteristic Warnings](https://github.com/homebridge/homebridge/wiki/Characteristic-Warnings)
+* Other Links (External)
+  * [Getting Started Video](https://www.youtube.com/watch?v=cptIm2naxs4)
