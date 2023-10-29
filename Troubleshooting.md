@@ -43,4 +43,3 @@ This message indicates that your operating system does not support the requested
 An operating system update will require rebuilding your setup, but with some simple steps you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your existing configuration and HomeKit settings.  Also doing the Operating System upgrade on a new SD card will allow you to keep your existing card as an additional backup.
 
 It is also recommended to shutdown your Apple home hubs during the update, and turn on again after the update is complete.
-
