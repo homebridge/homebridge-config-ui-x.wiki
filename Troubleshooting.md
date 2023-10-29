@@ -35,3 +35,15 @@ This message is displayed when the UI cannot find the Homebridge package. Try in
 ```
 sudo npm install -g --unsafe-perm homebridge
 ```
+
+## Error - update-node - Your version of Linux does not meet the GLIBC version
+
+### If running on the Homebridge Raspbian Image
+
+1 - Backup and make copy of config.
+2 - Flash SD with newest Homebridge Image.
+3 - Boot up Homebridge.
+4 - Restore backup.
+5 - Update plugins etc.
+Check if everything works correctly (there are all devices, plug-ins, no errors in the logs, etc.).
+If everything is ok, turn on Apple hubs.
