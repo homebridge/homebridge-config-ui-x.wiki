@@ -38,12 +38,9 @@ sudo npm install -g --unsafe-perm homebridge
 
 ## Error - update-node - Your version of Linux does not meet the GLIBC version
 
-### If running on the Homebridge Raspbian Image
+This message indicates that your operating system does not support the requested version of NodeJS. To resolve this and be able to install the updated NodeJS, you will need to update your operating system to a more recent version.
 
-1. Backup and make copy of config.
-2. Flash SD with newest Homebridge Image.
-3. Boot up Homebridge.
-4. Restore backup.
-5. Update plugins etc.
-Check if everything works correctly (there are all devices, plug-ins, no errors in the logs, etc.).
-If everything is ok, turn on Apple hubs.
+An operating system update will require rebuilding your setup, but with some simple steps you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your existing configuration and HomeKit settings.  Also doing the Operating System upgrade on a new SD card will allow you to keep your existing card as an additional backup.
+
+It is also recommended to shutdown your Apple home hubs during the update, and turn on again after the update is complete.
+
