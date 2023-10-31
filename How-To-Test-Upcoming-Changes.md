@@ -1,27 +1,46 @@
-This page provides general instructions on how to install the beta version of Homebridge Config UI X.
+## Current Versions
 
-To install the test version:
+<a href="https://www.npmjs.com/package/homebridge-config-ui-x"><img title="latest" src="https://badgen.net/npm/v/homebridge-config-ui-x/latest?label=latest"></a>
+<a href="https://www.npmjs.com/package/homebridge-config-ui-x/v/beta"><img title="beta" src="https://badgen.net/npm/v/homebridge-config-ui-x/beta?label=beta"></a>
 
-```
-sudo npm install -g --unsafe-perm homebridge-config-ui-x@beta
-```
+## Manage Stable Version
 
-Restart the service to take affect.
+### Using Homebridge UI:
 
-Alternatively, you can install beta versions via the UI directly:
+You can install the latest version via the UI directly:
 
 ![install-alternate-version](https://user-images.githubusercontent.com/3979615/145662378-5b0844ad-af6d-49a7-b51c-7ded003f5637.png)
 
----
+### Using Command Line:
 
-To revert back to the latest stable version:
+To install the latest version:
 
+```bash
+$ sudo npm install -g --unsafe-perm homebridge-config-ui-x@latest
 ```
-sudo npm install -g --unsafe-perm homebridge-config-ui-x@latest
+
+Restart Homebridge to take effect.
+
+To install a different version of Homebridge UI, replace the `4.50.0` with the version you wish to install. See [past releases](https://www.npmjs.com/package/homebridge-config-ui-x?activeTab=versions) of Homebridge on `npmjs.com`.
+
+```bash
+$ sudo npm install -g --unsafe-perm homebridge-config-ui-x@4.50.0
 ```
 
-Restart the service to take affect.
+## Manage Beta Version
 
-If you are currently running a beta version of Homebridge Config UI X you will receive an update notification in the UI when a stable build is released with the changes from test. You can safely update from beta back to stable from within the UI.
+### Using Homebridge UI:
 
-If you are currently running on a beta version and need to update to the latest beta / test version, you will need to do so via the command line.
+You can use the same method as above.
+
+### Using Command Line:
+
+```bash
+$ sudo npm install -g --unsafe-perm homebridge-config-ui-x@beta
+```
+
+Restart Homebridge to take effect.
+
+### Updates
+
+If you are currently running a beta version of Homebridge UI you will receive an update notification in the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) when a new stable or beta build is released.
