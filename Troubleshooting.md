@@ -40,6 +40,11 @@ sudo npm install -g --unsafe-perm homebridge
 
 This message indicates that your operating system does not support the requested version of NodeJS. To resolve this and be able to install the updated NodeJS, you will need to update your operating system to a more recent version.
 
-An operating system update will require rebuilding your setup, but with some simple steps you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your existing configuration and HomeKit settings.  Also doing the Operating System upgrade on a new SD card will allow you to keep your existing card as an additional backup.
+| To Install Node.js: | Needed `gclib` Version |
+|:-------------------:|:----------------------:|
+|         `18`        |        `>=2.28`        |
+|         `20`        |        `>=2.29`        |
 
-It is also recommended to shutdown your Apple home hubs during the update, and turn on again after the update is complete.
+An operating system update will require rebuilding your setup, but with some simple steps, you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your existing configuration and HomeKit settings.  Also doing the Operating System upgrade on a new SD card will allow you to keep your existing card as an additional backup.
+
+It is also recommended to shut down your Apple home hubs during the update, and turn on again after the update is complete.
