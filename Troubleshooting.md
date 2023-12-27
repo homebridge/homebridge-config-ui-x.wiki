@@ -10,10 +10,10 @@ Error messages include:
 Look for these keywords in the error message to help troubleshoot the issue:
 
 * `getaddrinfo` - your DNS resolver could not resolve `registry.npmjs.org`. Check your internet connection and DNS settings.
-* `ETIMEDOUT` or `Timeout` - the request took to long, the npm registry may be down, slow, or you may have internet issues, check https://status.npmjs.org/.  Other potential sources can be broken ipv6 implementations, disabling ipv6 has been reported to resolve.
+* `ETIMEDOUT` or `Timeout` - the request took too long, the npm registry may be down, slow, or you may have internet issues, check https://status.npmjs.org/.  Other potential sources can be broken IPv6 implementations, disabling IPv6 has been reported to resolve.
 * `Request failed with status code 503` - the npm registry is down, check https://status.npmjs.org/.
-* `certificate has expired` - check the date / time on your server is correct
-* `certificate is not yet valid` - check the date / time on your server is correct
+* `certificate has expired` - check the date/time on your server is correct
+* `certificate is not yet valid` - check the date/time on your server is correct
 
 ## Eero Routers
 
@@ -47,4 +47,4 @@ This message indicates that your operating system does not support the requested
 
 An operating system update will require rebuilding your setup, but with some simple steps, you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your existing configuration and HomeKit settings.  Also doing the Operating System upgrade on a new SD card will allow you to keep your existing card as an additional backup.
 
-It is also recommended to shut down your Apple home hubs during the update, and turn on again after the update is complete.
+It is also recommended to shut down your Apple Home Hubs during the update and turn them on again after the update is complete.
