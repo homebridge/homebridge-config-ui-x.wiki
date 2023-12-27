@@ -1,8 +1,8 @@
-- [NPM Registry Issues](#npm-registry-issues)
-- [Eero Routers](#eero-routers)
-- [Multiple Instances Of Homebridge Found Installed](#multiple-instances-of-homebridge-found-installed)
-- [Unable To Find Homebridge Installation](#unable-to-find-homebridge-installation)
-- [Error - `update-node` - Your Version Of Linux Does Not Meet The GLIBC Version](#error---update-node---your-version-of-linux-does-not-meet-the-glibc-version)
+- [NPM Registry Issues](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#npm-registry-issues)
+- [Eero Routers](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#eero-routers)
+- [Multiple Instances Of Homebridge Found Installed](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#multiple-instances-of-homebridge-found-installed)
+- [Unable To Find Homebridge Installation](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#unable-to-find-homebridge-installation)
+- [Error - `update-node` - Your Version Of Linux Does Not Meet The GLIBC Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#error---update-node---your-version-of-linux-does-not-meet-the-glibc-version)
 
 ## NPM Registry Issues
 
