@@ -1,5 +1,6 @@
 | Logger Names                                         | Description |
 |------------------------------------------------------|-------------|
+| **HAP-NodeJS**                                       |             |
 | <code>HAP-NodeJS:Accessory</code>                    |             |
 | <code>HAP-NodeJS:Advertiser</code>                   |             |
 | <code>HAP-NodeJS:Camera:Controller</code>            |             |
@@ -17,3 +18,12 @@
 | <code>HAP-NodeJS:Remote:Controller</code>            |             |
 | <code>HAP-NodeJS:Remote:GStreamer</code>             |             |
 | <code>HAP-NodeJS:Service</code>                      |             |
+| **Ciao**                                             |             |
+| <code>ciao:Announcer</code>                          |             |
+| <code>ciao:CiaoService</code>                        |             |
+| <code>ciao:decoder</code>                            |             |
+| <code>ciao:init</code>                               |             |
+| <code>ciao:MDNSServer</code>                         |             |
+| <code>ciao:NetworkManager</code>                     |             |
+| <code>ciao:Prober</code>                             |             |
+| <code>ciao:Responder</code>                          |             |
