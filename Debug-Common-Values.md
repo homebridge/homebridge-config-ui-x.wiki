@@ -1,3 +1,10 @@
+<span align="center">
+
+**🚧 This page is a work-in-progress**
+<br><br>
+
+</span>
+
 | Logger Names                                         | Description |
 |------------------------------------------------------|-------------|
 | **HAP-NodeJS**                                       |             |
