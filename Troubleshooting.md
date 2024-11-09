@@ -24,6 +24,31 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 - [Unable To Find Homebridge Installation](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#unable-to-find-homebridge-installation)
 - [Error - `update-node` - Your Version Of Linux Does Not Meet The GLIBC Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#error---update-node---your-version-of-linux-does-not-meet-the-glibc-version)
 
+Make sure you installed the package with `sudo` and used the `--unsafe-perm` flag. Most installation errors can be fixed by removing the Homebridge UI and reinstalling:
+
+## Errors During Installation
+
+```shell
+# cleanup
+sudo npm uninstall -g homebridge-config-ui-x
+
+# reinstall
+sudo npm install -g --unsafe-perm homebridge-config-ui-x
+```
+
+Make sure you are running [supported versions of node and npm](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js).
+
+## Home App Says Accessory Already Added
+
+To fix this, [Reset Homebridge](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit#how-to-reset-homebridge).
+
+## My iOS App Can't Find Homebridge
+
+Try the following:
+
+1. Swap between the `Bonjour HAP` and `Ciao` mDNS Advertiser options. See [the wiki](https://github.com/homebridge/homebridge/wiki/mDNS-Options) for more details.
+2. iOS DNS cache has gone stale or gotten misconfigured. To fix this, turn airplane mode on and back off to flush the DNS cache.
+
 ## NPM Registry Issues
 
 Error messages include:
