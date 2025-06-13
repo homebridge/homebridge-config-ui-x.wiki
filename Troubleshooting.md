@@ -64,7 +64,9 @@ Error messages include:
 Look for these keywords in the error message to help troubleshoot the issue:
 
 * `getaddrinfo` - your DNS resolver could not resolve `registry.npmjs.org`. Check your internet connection and DNS settings.
-* `ETIMEDOUT` or `Timeout` - the request took too long, the npm registry may be down, slow, or you may have internet issues, check https://status.npmjs.org/.  Other potential sources can be broken IPv6 implementations, disabling IPv6 has been reported to resolve.
+* `ETIMEDOUT` or `Timeout` - the request took too long, the npm registry may be down, slow, or you may have internet issues, check https://status.npmjs.org/.  Other potential sources can be:
+ - broken IPv6 implementations, disabling IPv6 has been reported to resolve or 
+ - DOS filters on https://registry.npmjs.org/, stopping homebridge for an hour should reset them.
 * `Request failed with status code 503` - the npm registry is down, check https://status.npmjs.org/.
 * `certificate has expired` - check the date/time on your server is correct
 * `certificate is not yet valid` - check the date/time on your server is correct
