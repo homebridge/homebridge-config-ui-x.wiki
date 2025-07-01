@@ -4,44 +4,25 @@
 <a href="https://www.npmjs.com/package/homebridge-config-ui-x/v/beta"><img title="beta" src="https://badgen.net/npm/v/homebridge-config-ui-x/beta?label=beta"></a>
 <a href="https://www.npmjs.com/package/homebridge-config-ui-x/v/alpha"><img title="beta" src="https://badgen.net/npm/v/homebridge-config-ui-x/beta?label=alpha"></a>
 
-## Manage Stable Version
+## Manage Version
 
 ### Using Homebridge UI:
 
-You can install the latest version via the UI directly:
+You can use the 'Manage Version' tool to install a different version of Homebridge UI.
 
-![install-alternate-version](https://user-images.githubusercontent.com/3979615/145662378-5b0844ad-af6d-49a7-b51c-7ded003f5637.png)
+From the status screen, click on 'Homebridge UI':
 
-### Using Command Line:
+<img width="1015" alt="Screenshot 2025-07-01 at 23 02 37" src="https://github.com/user-attachments/assets/e5838161-2158-4405-a8c4-c426e31b9084" />
 
-To install the latest version:
+A new window will appear, allowing you to select a new version to install.
 
-```bash
-$ sudo npm install -g --unsafe-perm homebridge-config-ui-x@latest
-```
+<img width="729" alt="Screenshot 2025-07-01 at 23 03 21" src="https://github.com/user-attachments/assets/84d54c78-431b-4d7d-876a-f29faf71b59c" />
 
-Restart Homebridge to take effect.
+This method can be used for:
 
-To install a different version of Homebridge UI, replace the `4.50.0` with the version you wish to install. See [past releases](https://www.npmjs.com/package/homebridge-config-ui-x?activeTab=versions) of Homebridge on `npmjs.com`.
-
-```bash
-$ sudo npm install -g --unsafe-perm homebridge-config-ui-x@4.50.0
-```
-
-## Manage Beta Version
-
-### Using Homebridge UI:
-
-You can use the same method as above.
-
-### Using Command Line:
-
-```bash
-$ sudo npm install -g --unsafe-perm homebridge-config-ui-x@beta
-```
-
-Restart Homebridge to take effect.
+- Updating to a beta version from the current stable version
+- Reverting to the stable version from having a beta version installed
 
 ### Updates
 
-If you are currently running a beta version of Homebridge UI you will receive an update notification in the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) when a new stable or beta build is released.
+If you are currently running a beta version of Homebridge UI, you will see an update notification on the status screen when a new stable or beta build is released:
