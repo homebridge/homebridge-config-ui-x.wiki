@@ -1,4 +1,4 @@
-Homebridge Config UI X has a REST API that is primarily used by the web client (i.e. the UI), but can also be consumed by other apps or personal scripts.
+The Homebridge UI includes a REST API that can be consumed by other apps or personal scripts.
 
 You can access the API reference via your local instance by going to `/swagger`
 
