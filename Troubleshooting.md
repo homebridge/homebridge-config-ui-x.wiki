@@ -52,6 +52,18 @@ Try the following:
 1. Swap between the `Bonjour HAP` and `Ciao` mDNS Advertiser options. See [the wiki](https://github.com/homebridge/homebridge/wiki/mDNS-Options) for more details.
 2. iOS DNS cache has gone stale or gotten misconfigured. To fix this, turn airplane mode on and back off to flush the DNS cache.
 
+## homebridge.local Stops Working After Enabling Matter
+
+If the UI no longer loads at `http://homebridge.local` (or your hostname) but still works via the IP address, the Matter bridge's own mDNS responder may be competing with your system's mDNS service (such as avahi) for IPv4 traffic on port 5353.
+
+To fix this, make the Matter mDNS responder IPv6-only:
+
+1. In the UI, go to **Settings** and enable **Disable IPv4 (Matter)** (requires Homebridge v2.2.0 and UI v5.26.0 or later).
+2. For Matter child bridges, the same toggle is in the plugin's bridge settings.
+3. Restart Homebridge.
+
+This is safe on almost all networks — Matter requires IPv6, and Apple hubs communicate with Matter devices over IPv6. See [mDNS Options](https://github.com/homebridge/homebridge/wiki/mDNS-Options) for the full explanation.
+
 ## NPM Registry Issues
 
 Error messages include:
