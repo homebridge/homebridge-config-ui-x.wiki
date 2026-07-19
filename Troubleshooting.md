@@ -29,14 +29,14 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 
 ## Errors During Installation
 
-Make sure you installed the package with `sudo` and used the `--unsafe-perm` flag. Most installation errors can be fixed by removing the Homebridge UI and reinstalling:
+Make sure you installed the package with `sudo`. Most installation errors can be fixed by removing the Homebridge UI and reinstalling:
 
 ```shell
 # cleanup
 sudo npm uninstall -g homebridge-config-ui-x
 
 # reinstall
-sudo npm install -g --unsafe-perm homebridge-config-ui-x
+sudo npm install -g homebridge-config-ui-x
 ```
 
 Make sure you are running [supported versions of node and npm](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js).
@@ -89,7 +89,7 @@ See the following guides to fix your setup:
 This message is displayed when the UI cannot find the Homebridge package. Try installing it:
 
 ```
-sudo npm install -g --unsafe-perm homebridge
+sudo npm install -g homebridge
 ```
 
 ## Error - `update-node` - Your Version Of Linux Does Not Meet The GLIBC Version

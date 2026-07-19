@@ -13,7 +13,7 @@ Manual configuration is not necessary when running using `hb-service`, see the g
 Install the package using npm:
 
 ```
-sudo npm install -g --unsafe-perm homebridge-config-ui-x
+sudo npm install -g homebridge-config-ui-x
 ```
 
 Add this to your homebridge `config.json` file
