@@ -19,8 +19,10 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 
 - [Home](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting)
 - [Errors During Installation](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#errors-during-installation)
+- [The Homebridge UI Will Not Load](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#the-homebridge-ui-will-not-load)
 - [Home App Says Accessory Already Added](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#home-app-says-accessory-already-added)
 - [My iOS App Can't Find Homebridge](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#my-ios-app-cant-find-homebridge)
+- [homebridge.local Stops Working After Enabling Matter](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#homebridgelocal-stops-working-after-enabling-matter)
 - [NPM Registry Issues](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#npm-registry-issues)
 - [Eero Routers](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#eero-routers)
 - [Multiple Instances Of Homebridge Found Installed](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#multiple-instances-of-homebridge-found-installed)
@@ -40,6 +42,38 @@ sudo npm install -g homebridge-config-ui-x
 ```
 
 Make sure you are running [supported versions of node and npm](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js).
+
+## The Homebridge UI Will Not Load
+
+If the UI does not appear at all, or it sits on **Waiting for the Homebridge UI server...**, then the UI is not running or cannot be reached. Homebridge itself may still be running normally — the UI is a separate web server that runs alongside it.
+
+**1. Check the address.** By default the UI runs on port `8581`, for example `http://homebridge.local:8581` or `http://<your-server-ip>:8581`. If `homebridge.local` does not work, try the IP address of your server instead.
+
+**2. Start the service.** From a terminal on the server:
+
+```shell
+hb-service start
+```
+
+If it is already running but not answering, restart it:
+
+```shell
+hb-service restart
+```
+
+**3. Read the logs.** These will usually say why it stopped:
+
+```shell
+hb-service logs
+```
+
+See [Homebridge Service Command](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command) for the full list of commands.
+
+### Other setups
+
+- **Docker** — restart the container, as the UI runs inside it. See [Enabling UI with Docker](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-UI-with-Docker).
+- **Standalone mode** — the UI runs as its own process rather than as part of the service. See [Standalone Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/Standalone-Mode).
+- **Behind a reverse proxy** — check the proxy is running and still pointing at the right port. See [Reverse Proxy: Nginx and SSL](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy:-Nginx-and-SSL) or [Reverse Proxy: Apache](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy:-Apache).
 
 ## Home App Says Accessory Already Added
 
