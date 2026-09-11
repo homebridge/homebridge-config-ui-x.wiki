@@ -19,6 +19,7 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 
 - [Home](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting)
 - [Errors During Installation](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#errors-during-installation)
+- [NPM Install-Script Approval](#npm-install-script-approval)
 - [The Homebridge UI Will Not Load](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#the-homebridge-ui-will-not-load)
 - [Home App Says Accessory Already Added](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#home-app-says-accessory-already-added)
 - [My iOS App Can't Find Homebridge](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#my-ios-app-cant-find-homebridge)
@@ -38,10 +39,30 @@ Make sure you installed the package with `sudo`. Most installation errors can be
 sudo npm uninstall -g homebridge-config-ui-x
 
 # reinstall
-sudo npm install -g homebridge-config-ui-x
+sudo npm install -g --allow-scripts=homebridge-config-ui-x,@homebridge/node-pty-prebuilt-multiarch,macos-temperature-sensor,osx-temperature-sensor homebridge-config-ui-x
 ```
 
 Make sure you are running [supported versions of node and npm](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js).
+
+## NPM Install-Script Approval
+
+Newer npm versions require the caller to explicitly approve installation scripts for globally installed packages. A globally installed package cannot approve its own dependencies through its `allowScripts` configuration. This affects native Homebridge UI installations on Linux, macOS, and Windows. See [issue #3021](https://github.com/homebridge/homebridge-config-ui-x/issues/3021).
+
+If installation reports `npm warn install-scripts` with packages not covered by `allowScripts`, required native installation scripts may have been skipped even if npm reports that packages were added successfully. With `--strict-allow-scripts`, npm reports `ESTRICTALLOWSCRIPTS` instead.
+
+For an installation managed through global npm commands, reinstall Homebridge and the UI with explicit script approval:
+
+```shell
+sudo npm install -g --allow-scripts=homebridge-config-ui-x,@homebridge/node-pty-prebuilt-multiarch,macos-temperature-sensor,osx-temperature-sensor homebridge homebridge-config-ui-x
+```
+
+On Windows, run the same command without `sudo` from an administrator Node.js command prompt.
+
+After installation completes successfully, restart an existing service with `hb-service restart` (use `sudo` on Linux). For a new installation, continue with the service setup step in your platform's installation guide.
+
+The approval list covers the Homebridge UI and its native dependencies, including the macOS temperature sensors. It does not approve the optional `@scarf/scarf` reporting script, so npm may still warn about that script. That warning alone does not indicate a failed native installation.
+
+These instructions apply to global npm installations. For installations managed through the Homebridge apt package or Docker image, follow the update instructions for that installation method.
 
 ## The Homebridge UI Will Not Load
 

@@ -13,8 +13,10 @@ Manual configuration is not necessary when running using `hb-service`, see the g
 Install the package using npm:
 
 ```
-sudo npm install -g homebridge-config-ui-x
+sudo npm install -g --allow-scripts=homebridge-config-ui-x,@homebridge/node-pty-prebuilt-multiarch,macos-temperature-sensor,osx-temperature-sensor homebridge-config-ui-x
 ```
+
+The `--allow-scripts` option allows the Homebridge UI and its native dependencies to run their installation scripts. Newer npm versions require explicit approval for these scripts during global installs. See [npm install-script approval](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#npm-install-script-approval) for details.
 
 Add this to your homebridge `config.json` file
 
