@@ -19,29 +19,36 @@ server {
 }
 
 server {
-  listen 443 ssl http2;
+  listen 443 ssl;
   server_name example.com www.example.com; # replace with your domain
  
   ssl_certificate /etc/letsencrypt/live/example.com/fullchain.pem; # replace with path to cert
   ssl_certificate_key /etc/letsencrypt/live/example.com/privkey.pem; # replace with path to key
 
-  ssl                         on;
   ssl_session_cache           builtin:1000  shared:SSL:10m;
-  ssl_protocols               TLSv1 TLSv1.1 TLSv1.2;
+  ssl_protocols               TLSv1.2 TLSv1.3;
   ssl_ciphers                 EECDH+ECDSA+AESGCM:EECDH+aRSA+AESGCM:EECDH+ECDSA+SHA512:EECDH+ECDSA+SHA384:EECDH+ECDSA+SHA256:ECDH+AESGCM:ECDH+AES256:DH+AESGCM:DH+AES256:RSA+AESGCM:!aNULL:!eNULL:!LOW:!RC4:!3DES:!MD5:!EXP:!PSK:!SRP:!DSS;
   ssl_prefer_server_ciphers   on;
   ssl_stapling                on;
   ssl_stapling_verify         on;
 
   location / {
-    proxy_pass                  http://127.0.0.1:8080; # replace 8080 with the port the ui is running on
+    proxy_pass                  http://127.0.0.1:8581; # replace 8581 with the port the ui is running on
     proxy_http_version          1.1;
     proxy_buffering             off;
     proxy_set_header            Host $host;
     proxy_set_header            Upgrade $http_upgrade;
     proxy_set_header            Connection "Upgrade";
     proxy_set_header            X-Real-IP $remote_addr;
-    proxy_set_header            X-Forward-For $proxy_add_x_forwarded_for;
+    proxy_set_header            X-Forwarded-For $proxy_add_x_forwarded_for;
   }
 }
 ```
+
+Test the configuration before reloading Nginx:
+
+```shell
+sudo nginx -t
+```
+
+If the test succeeds, reload Nginx using your system's service manager. HTTPS is enabled by `listen 443 ssl`; do not add the removed `ssl on` directive. See the [Nginx SSL documentation](https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl).

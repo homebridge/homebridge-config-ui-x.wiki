@@ -5,7 +5,7 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 ### Homebridge Troubleshooting
 
 - [Home](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting)
-- [Debug Mode](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#Debug_Mode)
+- [Debug Mode](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#debug-mode)
 - [Validate `config.json` Format](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#validate-configjson-format)
 - [Understanding Where Your Files Are (macOS)](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#understanding-where-your-files-are-macos)
 - [Reset Pairing/Accessories](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#reset-pairingaccessories)
