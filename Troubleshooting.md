@@ -161,13 +161,21 @@ sudo npm install -g homebridge
 
 ## Error - `update-node` - Your Version Of Linux Does Not Meet The GLIBC Version
 
-This message indicates that your operating system does not support the requested version of NodeJS. To resolve this and be able to install the updated NodeJS, you will need to update your operating system to a more recent version.
+The `hb-service update-node` command checks whether your system meets its GLIBC requirement. If the check fails, it reports `Your version of Linux does not meet the GLIBC version requirements to use this tool to upgrade Node.js`.
 
-| To Install Node.js: | Needed `gclib` Version |
+To check your GLIBC version, run `getconf GNU_LIBC_VERSION` on Linux or Raspberry Pi OS.
+
+| To Install Node.js: | Needed `GLIBC` Version |
 |:-------------------:|:----------------------:|
 |         `18`        |        `>=2.28`        |
-|         `20`        |        `>=2.29`        |
+|         `20`        |        `>=2.28`        |
+|         `22`        |        `>=2.28`        |
+|         `24`        |        `>=2.28`        |
 
-An operating system update will require rebuilding your setup, but with some simple steps, you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your existing configuration and HomeKit settings.  Also doing the Operating System upgrade on a new SD card will allow you to keep your existing card as an additional backup.
+These are the GLIBC minimums checked by the [current Homebridge updater](https://github.com/homebridge/homebridge-config-ui-x/blob/latest/src/bin/platforms/linux.ts). Node.js 18 and 20 are included for historical reference; see [supported Node.js versions](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) before choosing a version. Meeting the GLIBC minimum alone does not guarantee compatibility with every platform or native plugin.
 
-It is also recommended to shut down your Apple Home Hubs during the update and turn them on again after the update is complete.
+Older Homebridge UI versions may enforce a higher GLIBC requirement. If the error reports a higher minimum than this table, check your Homebridge UI version and update it to a version compatible with your current Node.js installation before retrying. An OS upgrade may not be necessary if your system already meets the current requirement.
+
+If your system's GLIBC version is below the required minimum, upgrade to an operating system release that provides a supported version. Depending on your distribution and upgrade path, you may be able to upgrade in place or may need to rebuild your setup. Create a [Homebridge backup](https://github.com/homebridge/homebridge/wiki/Backup-and-Restore) before upgrading. If you perform a fresh installation, restore the backup to recover your configuration and HomeKit pairing information. For SD-card installations, using a new card lets you retain the existing card as an additional backup.
+
+It is also recommended that you shut down your Apple Home hubs during the update and turn them on again after the update is complete.
