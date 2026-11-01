@@ -1,169 +1,93 @@
-This page is intended for users who decide not to run their setup using [`hb-service`](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command).
+This page is intended for users who want to set up the Homebridge UI by hand, for example to run it with their own service manager instead of using `hb-service install`.
 
-Manual configuration is not necessary when running using `hb-service`, see the guide for your platform:
+Most users do not need this page. To set up Homebridge and the UI as a service the normal way, see the guide for your platform:
 
-* [ Raspberry Pi (Raspbian)](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)
+* [Raspberry Pi](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)
 * [Debian or Ubuntu Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux)
 * [macOS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-macOS)
-* [Windows 10](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10)
+* [Windows](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10)
 * [Docker (Linux)](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Docker)
 
 ----
 
-Install the package using npm:
+**Since Homebridge UI v5.0.0, the UI only runs when Homebridge is started with [`hb-service`](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command).** Adding the `config` platform to your `config.json` and starting Homebridge with the `homebridge` command does not start the UI.
+
+## Install
+
+Install Homebridge and the Homebridge UI using npm:
 
 ```
-sudo npm install -g --allow-scripts=homebridge-config-ui-x,@homebridge/node-pty-prebuilt-multiarch,macos-temperature-sensor,osx-temperature-sensor homebridge-config-ui-x
+sudo npm install -g --allow-scripts=homebridge-config-ui-x,@homebridge/node-pty-prebuilt-multiarch,macos-temperature-sensor,osx-temperature-sensor homebridge homebridge-config-ui-x
 ```
 
 The `--allow-scripts` option allows the Homebridge UI and its native dependencies to run their installation scripts. Newer npm versions require explicit approval for these scripts during global installs. See [npm install-script approval](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#npm-install-script-approval) for details.
 
-Add this to your homebridge `config.json` file
+## Run With Your Own Service Manager
+
+Use `hb-service run` as the start command for your service. It starts both Homebridge and the UI, and restarts Homebridge if it stops. For example:
+
+```
+hb-service run -U /var/lib/homebridge
+```
+
+* `-U` is your Homebridge storage folder. If you leave it out, `hb-service` uses `/var/lib/homebridge` on Linux and `~/.homebridge` on macOS and Windows.
+* Run it as a normal user, not as `root`.
+* Set your service manager to start it on boot, and to start it again if it stops.
+
+When it starts, `hb-service run` creates the storage folder and a default `config.json` if they do not exist. It also adds the UI's `config` platform block if it is missing.
+
+The UI will then be available on port `8581`, for example http://localhost:8581.
+
+## Config
+
+The UI's settings live in the `config` platform block in your `config.json`:
 
 ```json
 "platforms": [
     {
       "platform": "config",
       "name": "Config",
-      "port": 8080,
-      "sudo": false
+      "port": 8581
     }
 ]
 ```
 
-Once you have installed and configured the plugin you can access the interface via http://localhost:8080.
+You can change most settings from the **Settings** page in the UI. All config options are [listed here](https://github.com/homebridge/homebridge-config-ui-x/wiki/Config-Options).
 
-*Docker users should set the environment variable `HOMEBRIDGE_CONFIG_UI=1` to enable the UI. No further manual installation or configuration is required. [See wiki for details](https://github.com/oznu/homebridge-config-ui-x/wiki/Enabling-UI-with-Docker).*
-
-**Optional Settings**
-
-* `log` - [See below for details](#log-viewer-configuration).
-* `sudo` - [See below for details](#sudo-mode).
-* `restart` - The command to run when a restart request is sent from the browser. If not populated it will just terminate the Homebridge process and let your process manager (like systemd) restart it.
-* `theme` - [See wiki for details](https://github.com/oznu/homebridge-config-ui-x/wiki/Themes)
-* `ssl` - [See below for details](#enabling-ssl)
-
-All config options are [listed here](https://github.com/oznu/homebridge-config-ui-x/wiki/Config-Options).
+*Docker users do not need to do any of this. The UI is always turned on in the Docker image. [See wiki for details](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-UI-with-Docker).*
 
 ## Accessory Control
 
-The plugin allows you to view and control some types of Homebridge accessories from your web browser.
+The UI allows you to view and control some types of Homebridge accessories from your web browser.
 
-To [enable accessory control](https://github.com/oznu/homebridge-config-ui-x/wiki/Enabling-Accessory-Control) you must be running Homebridge in insecure mode:
-
-```
-homebridge -I
-```
-
-Not all accessory types are supported. See [this issue](https://github.com/oznu/homebridge-config-ui-x/issues/47) for a full list of supported accessory types.
-
-**Controlling Multiple Instances**
-
-*Homebridge Config UI X's* Accessory Control feature allows you to control the accessories from multiple instances of Homebridge. To make this work all instances you want to control must have the same PIN, be on the same network, and be running in insecure mode. Your other instances are automatically discovered, however you can blacklist instances you don't want to control using the plugin settings.
+This needs Homebridge to run in insecure mode. `hb-service` turns this on by default. See [Enabling Accessory Control](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-Accessory-Control) for how to turn it on or off, and how to choose which bridges the UI can control.
 
 ## Log Viewer Configuration
 
-*Homebridge Config UI X* allows you to view the homebridge process logs in the browser. These logs can be loaded from a file or from a command.
+You no longer need to set up the log viewer.
 
-Adjusting the log viewer config does nothing when running with `hb-service` as the log view is automatically configured for you.
+`hb-service` writes the Homebridge log to `homebridge.log` in your Homebridge storage folder, and the UI reads it from there. The old `log` options (`method`, `path`, `service` and `command`) no longer do anything.
 
-### Logs From File
-
-Example loading logs from a file, change `/var/log/homebridge.log` to the actual location of your log file:
-
-```json
-"platforms": [
-    {
-      "platform": "config",
-      "name": "Config",
-      "port": 8080,
-      "log": {
-        "method": "file",
-        "path": "/var/log/homebridge.log"
-      }
-    }
-]
-```
-
-*Make sure the user which is running the Homebridge process has the correct permissions to read the log file. You may need to enable the [sudo option](#sudo-mode) to avoid permission errors if you are not running Homebridge as root.*
-
-### Logs From Systemd
-
-If you're using `systemd` to manage the Homebridge process then you can just set the `method` to `systemd`:
-
-```json
-"platforms": [
-    {
-      "platform": "config",
-      "name": "Config",
-      "port": 8080,
-      "restart": "sudo -n systemctl restart homebridge",
-      "log": {
-        "method": "systemd",
-        "service": "homebridge"
-      }
-    }
-]
-```
-
-*You may need to enable the [sudo option](#sudo-mode) to avoid permission errors if you are not running Homebridge as root.*
-
-### Logs From Custom Command
-
-The `log` option can alternatively specify a command to spawn that will stream the logs to the client. This command should stream the logs to `stdout`:
-
-```json
-"platforms": [
-    {
-      "platform": "config",
-      "name": "Config",
-      "port": 8080,
-      "log": {
-        "method": "custom",
-        "command": "sudo -n tail -n 100 -f /var/log/homebridge.log"
-      }
-    }
-]
-```
+You can still control how big the log file gets with `log.maxSize` and `log.truncateSize`. See [Config Options](https://github.com/homebridge/homebridge-config-ui-x/wiki/Config-Options#log).
 
 ## Sudo Mode
 
-Many operations performed by *Homebridge Config UI X*, such as installing plugins, upgrading Homebridge and viewing the logs can require root permissions. You can run the Homebridge service as root or you can enable the `sudo` option in the config.
-
-```json
-"platforms": [
-    {
-      "platform": "config",
-      "name": "Config",
-      "port": 8080,
-      "sudo": true
-    }
-]
-```
-
-When `sudo` mode is enabled *Homebridge Config UI X* will use `sudo` when executing installing, removing or upgrading plugins, viewing the logs using the [Logs From File](#logs-from-file) or [Logs From Systemd](#logs-from-systemd) method, and when upgrading Homebridge. It will not be used for [Logs From Custom Command](#logs-from-custom-command) or custom restart commands.
-
-### Password-less sudo required
-
-For `sudo` mode to work password-less sudo is required. You can enable password-less sudo by adding this entry to the bottom of your `/etc/sudoers` file (use `visudo` to edit the file!):
-
-```
-homebridge    ALL=(ALL) NOPASSWD: ALL
-```
-
-*Replace `homebridge` with the actual user you are running Homebridge as.*
-
+The `sudo` and `restart` options no longer do anything. The UI works out for itself when it needs to use `sudo`.
 
 ## Enabling SSL
 
-You can run this plugin over an encrypted HTTPS connection by configuring the `ssl` options.
+You can run the UI over an encrypted HTTPS connection.
+
+The easiest way is from the UI: go to **Settings**, open the **Security** section, and use **Enable HTTPS**. You can upload your own certificate files or use a self-signed certificate.
+
+You can also set the `ssl` options in `config.json` yourself:
 
 ```json
 "platforms": [
     {
       "platform": "config",
       "name": "Config",
-      "port": 8080,
+      "port": 8581,
       "ssl": {
         "key": "/path/to/privkey.pem",
         "cert": "/path/to/fullchain.pem"
@@ -179,7 +103,7 @@ Or if using a **PKCS#12** certificate you can setup SSL like this:
     {
       "platform": "config",
       "name": "Config",
-      "port": 8080,
+      "port": 8581,
       "ssl": {
         "pfx": "/path/to/cert.pfx",
         "passphrase": "sample"
@@ -187,3 +111,5 @@ Or if using a **PKCS#12** certificate you can setup SSL like this:
     }
 ]
 ```
+
+Restart Homebridge and the UI after changing these settings.
