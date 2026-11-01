@@ -73,27 +73,31 @@ If the UI does not appear at all, or it sits on **Waiting for the Homebridge UI 
 **2. Start the service.** From a terminal on the server:
 
 ```shell
-hb-service start
+sudo hb-service start
 ```
 
 If it is already running but not answering, restart it:
 
 ```shell
-hb-service restart
+sudo hb-service restart
 ```
+
+You can check whether the UI is running with `sudo hb-service status`.
 
 **3. Read the logs.** These will usually say why it stopped:
 
 ```shell
-hb-service logs
+sudo hb-service logs
 ```
+
+On Windows, run these commands without `sudo` from a Node.js command prompt running as Administrator.
 
 See [Homebridge Service Command](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command) for the full list of commands.
 
 ### Other setups
 
 - **Docker** — restart the container, as the UI runs inside it. See [Enabling UI with Docker](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-UI-with-Docker).
-- **Standalone mode** — the UI runs as its own process rather than as part of the service. See [Standalone Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/Standalone-Mode).
+- **Not using `hb-service`** — since Homebridge UI v5.0.0, the UI only runs when Homebridge is started with `hb-service`. This includes the old standalone mode, which was removed. See [Manual Configuration](https://github.com/homebridge/homebridge-config-ui-x/wiki/Manual-Configuration) and [Standalone Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/Standalone-Mode).
 - **Behind a reverse proxy** — check the proxy is running and still pointing at the right port. See [Reverse Proxy: Nginx and SSL](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy:-Nginx-and-SSL) or [Reverse Proxy: Apache](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy:-Apache).
 
 ## Home App Says Accessory Already Added
@@ -104,7 +108,7 @@ To fix this, [Reset Homebridge](https://github.com/homebridge/homebridge/wiki/Co
 
 Try the following:
 
-1. Swap between the `Bonjour HAP` and `Ciao` mDNS Advertiser options. See [the wiki](https://github.com/homebridge/homebridge/wiki/mDNS-Options) for more details.
+1. Try a different mDNS advertiser. In the UI, go to **Settings**, open the **Network** section, and change **mDNS Advertiser** (for example to Avahi, Ciao or Bonjour HAP). See [the wiki](https://github.com/homebridge/homebridge/wiki/mDNS-Options) for more details.
 2. iOS DNS cache has gone stale or gotten misconfigured. To fix this, turn airplane mode on and back off to flush the DNS cache.
 
 ## homebridge.local Stops Working After Enabling Matter
@@ -126,7 +130,7 @@ Error messages include:
 * Failed to check registry.npmjs.org for updates ...
 * Failed to search the npm registry ...
 
-**This is not an issue with Homebridge Config UI X in most cases.**
+**This is not an issue with the Homebridge UI in most cases.**
 
 Look for these keywords in the error message to help troubleshoot the issue:
 
@@ -167,12 +171,11 @@ To check your GLIBC version, run `getconf GNU_LIBC_VERSION` on Linux or Raspberr
 
 | To Install Node.js: | Needed `GLIBC` Version |
 |:-------------------:|:----------------------:|
-|         `18`        |        `>=2.28`        |
-|         `20`        |        `>=2.28`        |
 |         `22`        |        `>=2.28`        |
 |         `24`        |        `>=2.28`        |
+|         `26`        |        `>=2.28`        |
 
-These are the GLIBC minimums checked by the [current Homebridge updater](https://github.com/homebridge/homebridge-config-ui-x/blob/latest/src/bin/platforms/linux.ts). Node.js 18 and 20 are included for historical reference; see [supported Node.js versions](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) before choosing a version. Meeting the GLIBC minimum alone does not guarantee compatibility with every platform or native plugin.
+These are the GLIBC minimums checked by the [current Homebridge updater](https://github.com/homebridge/homebridge-config-ui-x/blob/latest/src/bin/platforms/linux.ts). See [supported Node.js versions](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) before choosing a version. Meeting the GLIBC minimum alone does not guarantee compatibility with every platform or native plugin.
 
 Older Homebridge UI versions may enforce a higher GLIBC requirement. If the error reports a higher minimum than this table, check your Homebridge UI version and update it to a version compatible with your current Node.js installation before retrying. An OS upgrade may not be necessary if your system already meets the current requirement.
 
