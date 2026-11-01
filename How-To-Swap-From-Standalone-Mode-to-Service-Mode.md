@@ -1,8 +1,10 @@
-This article describes how to swap from the depreciated [Standalone Mode](https://github.com/oznu/homebridge-config-ui-x/wiki/Standalone-Mode) to "service" using the provided [`hb-service`](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command) command.
+This article describes how to swap from [Standalone Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/Standalone-Mode) to "service" using the provided [`hb-service`](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command) command.
+
+Standalone mode was removed in Homebridge UI v5.0.0. If you still use it, follow these steps before you update the UI to v5 or later.
 
 ## Advantages of Service Mode
 
-Users running under [`hb-service`](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command) retain the same advantages of the depreciated Standalone Mode:
+Users running under [`hb-service`](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command) retain the same advantages of the old Standalone Mode:
 
 :heavy_check_mark: &nbsp; The UI remains online even if Homebridge is crashing due to a config error<br/>
 :heavy_check_mark: &nbsp; Automatic start on boot<br/>
@@ -50,11 +52,11 @@ sudo hb-service install --user homebridge --port 8080 -U /var/lib/homebridge
 * `--port`: the port the UI should run on.
 * `-U`: the Homebridge storage directory, if it does not exist it will be created with the default `config.json` pre-configured.
 
-That's it. You should be back up and running in "Service Mode". The `hb-service` utility provides many useful commands for managing Homebridge from the command line, see the [[Homebridge Service Command]] wiki page for futher details.
+That's it. You should be back up and running in "Service Mode". The UI will be on port `8080`, as set by `--port` above. The `hb-service` utility provides many useful commands for managing Homebridge from the command line, see the [[Homebridge Service Command]] wiki page for further details.
 
 ## Multiple Instances
 
-`hb-service` makes it easy to run multiple instances. See the [Multiple Instances](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances) section of the Service Command wiki page.
+`hb-service` can run multiple instances, but this is deprecated. Use [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) instead where you can. See the [Multiple Instances](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances) section of the Service Command wiki page.
 
 ```
 sudo hb-service install --user homebridge --port 8081 --service-name homebridge-two -U /var/lib/homebridge-two 
@@ -62,4 +64,4 @@ sudo hb-service install --user homebridge --port 8081 --service-name homebridge-
 
 ## Docker
 
-If you are running in Docker, you can migrate to "Service Mode" by pulling down the latest version of the [oznu/homebridge](https://github.com/oznu/docker-homebridge) Docker image.
+If you are running in Docker, you can migrate to "Service Mode" by pulling down the latest version of the [homebridge/homebridge](https://github.com/homebridge/docker-homebridge) Docker image. If your setup still uses the old `oznu/homebridge` image, change it to `homebridge/homebridge`.
