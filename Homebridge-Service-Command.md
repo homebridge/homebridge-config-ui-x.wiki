@@ -1,11 +1,11 @@
-Homebridge Config UI X provides the `hb-service` command which makes it easy to set up Homebridge as a service on Linux, macOS and Windows 10.
+The Homebridge UI provides the `hb-service` command which makes it easy to set up Homebridge as a service on Linux, macOS, FreeBSD and Windows.
 
 - [Features](#features)
 - [Requirements](#requirements)
 - [Setup a Homebridge Service](#setup-a-homebridge-service)
     + [Linux](#linux)
     + [macOS](#macos)
-    + [Windows 10](#windows-10)
+    + [Windows](#windows)
 - [Stopping the Service](#stopping-the-service)
 - [Starting the Service](#starting-the-service)
 - [Restarting the Service](#restarting-the-service)
@@ -14,10 +14,11 @@ Homebridge Config UI X provides the `hb-service` command which makes it easy to 
 - [Multiple Instances](#multiple-instances)
 - [Homebridge UI Port](#homebridge-ui-port)
 - [Update Node.js](#update-nodejs)
+- [Other Commands](#other-commands)
 
 # Features
 
-In addition to the features Homebridge Config UI X provides to all users, those who set up Homebridge using `hb-service` also get:
+In addition to the features the Homebridge UI provides to all users, those who set up Homebridge using `hb-service` also get:
 
 :heavy_check_mark: &nbsp; Automatic start on boot<br/>
 :heavy_check_mark: &nbsp; Automatic restart if Homebridge crashes<br/>
@@ -29,21 +30,25 @@ In addition to the features Homebridge Config UI X provides to all users, those 
 :heavy_check_mark: &nbsp; The ability to monitor and restart [child bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges)<br/>
 :heavy_check_mark: &nbsp; The ability to clear the Homebridge accessory cache from the UI<br/>
 :heavy_check_mark: &nbsp; The ability to remove selected accessories from Homebridge accessory cache from the UI<br/>
-:heavy_check_mark: &nbsp; The ability to set the Homebridge `-D` debug, `-R` remove orphans, and `-I` insecure mode flags from the UI<br/>
+:heavy_check_mark: &nbsp; The ability to set the Homebridge `-D` debug, `-K` keep orphans, and `-I` insecure mode flags from the UI<br/>
 :heavy_check_mark: &nbsp; The ability to set the `DEBUG` and `NODE_OPTIONS` environment variables from the UI<br/>
 
 
 # Requirements 
 
-To use the `hb-service` command you must have Homebridge and Homebridge Config UI X installed globally and be running a [supported version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) of Node.js.
+To use the `hb-service` command you must have Homebridge and the Homebridge UI installed globally and be running a [supported version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) of Node.js (currently v22.12.0 or later, v24 or v26).
 
 The `hb-service` command is intended for new Homebridge installations. If you already have Homebridge set up as a service using an alternative method you should not use these commands.
 
+If you used the Raspberry Pi image, the Debian / Ubuntu `apt` package, the Synology package or Docker, Homebridge is already set up as a service for you. You do not need to run `hb-service install`, and some commands work differently or are not available.
+
 Full step-by-step setup guides for each platform, including instructions on how to install Node.js can be found here:
 
-* [Setup Homebridge as a service on Linux](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-&-Systemd-(Raspbian,-Ubuntu,-Debian))
-* [Setup Homebridge as a service on Windows 10](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-on-Windows-10)
-* [Setup Homebridge as a service on macOS](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-UI-on-macOS)
+* [Setup Homebridge on Debian or Ubuntu Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux)
+* [Setup Homebridge on Red Hat, CentOS or Fedora Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Red-Hat%2C-CentOS-or-Fedora-Linux)
+* [Setup Homebridge on Arch Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux)
+* [Setup Homebridge on Windows](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10)
+* [Setup Homebridge on macOS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-macOS)
 
 # Setup a Homebridge Service
 
@@ -53,7 +58,7 @@ The command to set up a service is basically the same on each platform.
 
 💡 [Ubuntu / Debian / Raspberry Pi OS (or similar) users should follow this guide](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux)
 
-On Linux you need to use `sudo` and pass the `--user` attribute to specify for which user the service should be installed. If the user does not exist it will be created.
+On Linux and FreeBSD you need to use `sudo` and pass the `--user` attribute to specify for which user the service should be installed. If the user does not exist it will be created.
 
 ```
 sudo hb-service install --user homebridge
@@ -67,9 +72,9 @@ On macOS you need to use `sudo` to do the initial installation. The Homebridge s
 sudo hb-service install
 ```
 
-### Windows 10:
+### Windows:
 
-On Windows 10 this command needs to be run in a Node.js command prompt running as Administrator. [See the full guide here](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-on-Windows-10).
+On Windows 10 and 11 this command needs to be run in a Node.js command prompt running as Administrator. [See the full guide here](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10).
 
 ```
 hb-service install
@@ -77,10 +82,14 @@ hb-service install
 
 # Stopping the Service
 
+On Linux and macOS, put `sudo` in front of the commands below. On Windows, run them without `sudo` from a Node.js command prompt running as Administrator.
+
+These commands are not available inside Docker. Restart the container instead.
+
 To stop the Homebridge service:
 
 ```
-hb-service stop
+sudo hb-service stop
 ```
 
 # Starting the Service
@@ -88,7 +97,7 @@ hb-service stop
 To start the Homebridge service:
 
 ```
-hb-service start
+sudo hb-service start
 ```
 
 # Restarting the Service
@@ -96,7 +105,7 @@ hb-service start
 To restart the Homebridge service:
 
 ```
-hb-service restart
+sudo hb-service restart
 ```
 
 # View Logs
@@ -104,7 +113,7 @@ hb-service restart
 To tail the Homebridge service logs at the command line run:
 
 ```
-hb-service logs
+sudo hb-service logs
 ```
 
 # Uninstalling
@@ -112,15 +121,17 @@ hb-service logs
 Run the following command to stop Homebridge and remove the service from your system:
 
 ```
-hb-service uninstall
+sudo hb-service uninstall
 ```
+
+This command is not available if you used the Raspberry Pi image, the Debian / Ubuntu `apt` package or the Synology package.
 
 
 # Multiple Instances
 
 **:bulb: Homebridge now supports [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) which is an easier way to run multiple instances.**
 
-**:warning: Multiple instance support is now depreciated, use [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) instead.**
+**:warning: Multiple instance support is now deprecated, use [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges) instead.**
 
 If you need to run more than one instance of Homebridge for whatever reason, you can use the `--service-name` flag to specify an alternate instance name. Note that `Homebridge` refers to the default instance.
 
@@ -129,11 +140,14 @@ You will also need to pass in the `--port` flag to specify which port you want t
 Create a new secondary instance:
 
 ```bash
-# macOS / Windows:
-hb-service install --service-name homebridge-two --port 8080
+# macOS:
+sudo hb-service install --service-name homebridge-two --port 8582
 
-# Linux / Raspbian:
-hb-service install --user homebridge --service-name homebridge-two --port 8080
+# Windows (Administrator command prompt):
+hb-service install --service-name homebridge-two --port 8582
+
+# Linux:
+sudo hb-service install --user homebridge --service-name homebridge-two --port 8582
 ```
 
 To manage your secondary instances you need to pass the `--service-name` flag each time, for example:
@@ -141,24 +155,26 @@ To manage your secondary instances you need to pass the `--service-name` flag ea
 > Tip: You can use the `-S` flag instead of `--service-name`.
 
 ```
-hb-service stop -S homebridge-two
-hb-service start -S homebridge-two
-hb-service restart -S homebridge-two
-hb-service logs -S homebridge-two
-hb-service uninstall -S homebridge-two
+sudo hb-service stop -S homebridge-two
+sudo hb-service start -S homebridge-two
+sudo hb-service restart -S homebridge-two
+sudo hb-service logs -S homebridge-two
+sudo hb-service uninstall -S homebridge-two
 ```
 
 # Homebridge UI Port
 
-You can set the port the Homebridge UI will use during installation using the `--port` flag. For example:
+The Homebridge UI uses port `8581` by default. You can set a different port during installation using the `--port` flag. For example:
 
 ```
-hb-service install --port 8080
+sudo hb-service install --port 8080
 ```
+
+On Linux, you also need to add `--user`, as shown in [Setup a Homebridge Service](#setup-a-homebridge-service). After installation, you can change the port from the UI in **Settings** > **Homebridge UI Port**.
 
 # Update Node.js
 
-> This feature is not available on Windows.
+> This feature is not available on Windows or FreeBSD.
 
 The `hb-service update-node` command helps you update Node.js on Linux and macOS. 
 
@@ -170,14 +186,45 @@ To update to the latest LTS version of Node.js, or to the latest minor version o
 sudo hb-service update-node
 ```
 
-To install a specific version, you can add the version number to the command:
+This can move you to a new major version. For example, if you are on v22 and the latest LTS version is v26, it will install v26.
+
+To install a specific version, you can add the version number to the command. For example, to install the latest v24 release:
 
 ```
-sudo hb-service update-node 20.10.0
+sudo hb-service update-node 24
 ``` 
+
+Or to install an exact version:
+
+```
+sudo hb-service update-node 22.12.0
+```
+
+The command will not install a version older than v22.12.0. On 32-bit ARM systems (for example 32-bit Raspberry Pi OS), it will not install v24 or later, as Node.js only makes those versions for 64-bit systems. See [How To Update Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) for the supported versions.
 
 This command will only work when Node.js is installed in one of the following locations:
 
-* `/usr/bin/node`
-* `/usr/local/bin/node`
+* Linux: `/usr/bin/node` or `/usr/local/bin/node`, or the Node.js that comes with the Homebridge `apt` package or Synology package
+* macOS: `/usr/local/bin/node` (the official Node.js installer), or the Node.js that comes with the Homebridge macOS package
 
+On Linux, your system also needs a recent enough GLIBC version. See [GLIBC requirements](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#error---update-node---your-version-of-linux-does-not-meet-the-glibc-version).
+
+# Other Commands
+
+As above, leave out `sudo` on Windows.
+
+To check that the Homebridge UI is running (add `--port` if your UI does not use port `8581`):
+
+```
+sudo hb-service status
+```
+
+To rebuild all your plugins and other modules after you change your Node.js version yourself:
+
+```
+sudo hb-service rebuild --all
+```
+
+If you used the Raspberry Pi image, the Debian / Ubuntu `apt` package or the Synology package, you can install a plugin with `hb-service add`. See [How to Install Alternate Plugin Versions](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions).
+
+To see all the commands, run `hb-service` with no command.
