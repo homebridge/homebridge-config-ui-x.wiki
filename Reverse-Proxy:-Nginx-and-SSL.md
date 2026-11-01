@@ -1,6 +1,8 @@
-If you wish to enable secure connections to your [homebridge-config-ui-x](https://github.com/oznu/homebridge-config-ui-x) instance you can use any suitable [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) to achieve this. For example, Nginx.
+If you wish to enable secure connections to your [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) instance you can use any suitable [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) to achieve this. For example, Nginx.
 
-[Nginx](https://www.nginx.com/) is a free, open source web server which can also be used as a reverse proxy, load balancer and HTTP cache and run on [Linux](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/#installing-prebuilt-debian-packages), [macOS](http://formulae.brew.sh/formula/nginx) and [Windows](http://nginx.org/en/docs/windows.html).
+[Nginx](https://nginx.org/) is a free, open source web server which can also be used as a reverse proxy, load balancer and HTTP cache and run on [Linux](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/#installing-prebuilt-debian-packages), [macOS](https://formulae.brew.sh/formula/nginx) and [Windows](https://nginx.org/en/docs/windows.html).
+
+If you only need HTTPS, the Homebridge UI can also do this by itself, without a reverse proxy. Go to **Settings**, open the **Security** section, and use **Enable HTTPS**. See [Enabling SSL](https://github.com/homebridge/homebridge-config-ui-x/wiki/Manual-Configuration#enabling-ssl).
 
 How to initially setup Nginx and generate your SSL certificates will depend on what system you are using. [This guide](https://webcodr.io/2018/02/nginx-reverse-proxy-on-raspberry-pi-with-lets-encrypt/) shows how to get Nginx and Let's Encrypt up and running on Debian Linux / Raspbian.
 
