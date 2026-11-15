@@ -36,6 +36,7 @@ These logs can be very busy. Turn them off again when you have finished.
 | <code>HAP-NodeJS:EventEmitter</code>                 |             |
 | <code>HAP-NodeJS:HAPServer</code>                    |             |
 | <code>HAP-NodeJS:HKSV</code>                         |             |
+| <code>HAP-NodeJS:Init</code>                         | The line that says HAP-NodeJS is starting, with its version. From HAP-NodeJS v2.3.1 (Homebridge v2.5.1); before, this line was under `HAP-NodeJS:Advertiser`. |
 | <code>HAP-NodeJS:Remote:Controller</code>            |             |
 | <code>HAP-NodeJS:Remote:GStreamer</code>             |             |
 | <code>HAP-NodeJS:Service</code>                      |             |
