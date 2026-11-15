@@ -33,6 +33,11 @@ In addition to the features the Homebridge UI provides to all users, those who s
 :heavy_check_mark: &nbsp; The ability to set the Homebridge `-D` debug, `-K` keep orphans, and `-I` insecure mode flags from the UI<br/>
 :heavy_check_mark: &nbsp; The ability to set the `DEBUG` and `NODE_OPTIONS` environment variables from the UI<br/>
 
+About the `config.json` check on start:
+
+* If `config.json` is not valid JSON, `hb-service` backs it up as `config.json.invalid.<time>` in the storage folder and makes a new default `config.json`.
+* From Homebridge UI v5.30.2, if `config.json` is there but can not be read (for example, it is owned by another user after a `sudo` command, or there is a disk error), `hb-service` leaves the file as it is, logs `Could not read ...`, and stops. It does not replace the file, because a new `config.json` has a new bridge username and pin, which would unpair your bridge from HomeKit. When it runs as a service, it is started again every few seconds and stops again each time, until the file can be read. Fix the file's owner or permissions, and it then starts as normal.
+
 
 # Requirements 
 
