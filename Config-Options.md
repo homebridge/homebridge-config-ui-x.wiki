@@ -230,4 +230,5 @@ A minimal `config` platform block looks like this:
 
 * Type: string
 * Default: `undefined`
-* Description: The path to an image to show on the UI login page. If this is not set, the default login wallpaper is used. You can upload a wallpaper from **Settings** > **Wallpaper**.
+* Description: The file name of an image to show on the UI login page. If this is not set, the default login wallpaper is used. You can upload a wallpaper from **Settings** > **Wallpaper**.
+* From Homebridge UI v5.30.2, this must be the plain file name of an image in the Homebridge storage folder, for example `my-wallpaper.jpg`. A path, such as `/home/pi/my-wallpaper.jpg` or `images/my-wallpaper.jpg`, no longer works, and the default wallpaper is shown instead. The name must end in an image file type (such as `.jpg`, `.png` or `.webp`) and must not start with a dot. A wallpaper you upload from the settings is already saved this way.
