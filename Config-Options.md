@@ -14,6 +14,12 @@ A minimal `config` platform block looks like this:
 ]
 ```
 
+### accessoryCameras
+
+* Type: boolean
+* Default: `true`
+* Description: Show camera snapshots on the tiles of the Accessories page, and let users open the live view of a camera. Set it to `false` to turn both off. In the UI this is the **Camera snapshots and live view** setting, in the **Display** section. Needs Homebridge UI v5.31.0 or later.
+
 ### accessoryControl
 
 * Type: object

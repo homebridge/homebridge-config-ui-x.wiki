@@ -21,6 +21,12 @@ The UI can control accessories on your main bridge, your child bridges and other
 
 To stop the UI controlling a bridge, go to **Settings**, open the **Startup & Environment** section, and click **Accessory Control Lists**. This option only shows when **Enable UI Accessory Control** is on.
 
+### Cameras
+
+From Homebridge UI v5.31.0, the Accessories page shows a recent picture on the tile of each camera and doorbell. Open the tile to start the live view.
+
+To turn this off, go to **Settings**, open the **Display** section, and turn off **Camera snapshots and live view**.
+
 ### Command Line
 
 If you start Homebridge yourself, add the `-I` flag:
