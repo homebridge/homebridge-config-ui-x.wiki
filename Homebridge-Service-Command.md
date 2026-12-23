@@ -41,7 +41,7 @@ About the `config.json` check on start:
 
 # Requirements 
 
-To use the `hb-service` command you must have Homebridge and the Homebridge UI installed globally and be running a [supported version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) of Node.js (currently v22.12.0 or later, v24 or v26).
+To use the `hb-service` command you must have Homebridge and the Homebridge UI installed globally and be running a [supported version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) of Node.js (currently v22.20.0 or later, v24 or v26).
 
 The `hb-service` command is intended for new Homebridge installations. If you already have Homebridge set up as a service using an alternative method you should not use these commands.
 
@@ -202,10 +202,10 @@ sudo hb-service update-node 24
 Or to install an exact version:
 
 ```
-sudo hb-service update-node 22.12.0
+sudo hb-service update-node 22.20.0
 ```
 
-The command will not install a version older than v22.12.0. On 32-bit ARM systems (for example 32-bit Raspberry Pi OS), it will not install v24 or later, as Node.js only makes those versions for 64-bit systems. See [How To Update Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) for the supported versions.
+The command will not install a version older than v22.12.0. Homebridge v2.6.0 and later need v22.20.0 or later, so do not choose an older v22 version than that. On 32-bit ARM systems (for example 32-bit Raspberry Pi OS), it will not install v24 or later, as Node.js only makes those versions for 64-bit systems. See [How To Update Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js) for the supported versions.
 
 This command will only work when Node.js is installed in one of the following locations:
 
